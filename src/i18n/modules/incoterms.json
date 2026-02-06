@@ -1,0 +1,38 @@
+{
+  "spa": {
+    "headers": {
+      "id": "Id",
+      "code": "Código",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "Id",
+      "code": "Código",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estado"
+    },
+    "title": "Incoterms"
+  },
+  "eng": {
+    "headers": {
+      "id": "Id",
+      "code": "Code",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "Id",
+      "code": "Code",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status"
+    },
+    "title": "Incoterms"
+  }
+}

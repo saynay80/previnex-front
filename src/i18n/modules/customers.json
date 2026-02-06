@@ -1,0 +1,100 @@
+{
+  "spa": {
+    "headers": {
+      "id": "Id",
+      "name": "Nombre",
+      "tax_address": "Dirección Fiscal",
+      "rfc": "RFC",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "type_of_person": "Tipo de persona",
+      "status": "Estado",
+      "actions": "Acciones",
+
+      "created_at": "Creado",
+      "updated_at": "Actualizado",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "Coincidencia 69B",
+      "taxpayer_69b_status": "Estatus 69B",
+      "taxpayer_69b_tax_id": "RFC 69B",
+      "taxpayer_69b_name": "Nombre 69B",
+      "sat_global_official_number": "No. oficio",
+      "sat_global_official_date": "Fecha oficio",
+      "presumption_number": "No. presunción",
+      "presumption_date": "Fecha presunción"
+    },
+    "labels": {
+      "name": "Nombre",
+      "tax_address": "Dirección Fiscal",
+      "rfc": "RFC",
+      "email": "Correo",
+      "type_of_person": "Tipo de persona",
+      "phone": "Teléfono",
+      "status": "Estado",
+
+      "created_at": "Creado",
+      "updated_at": "Actualizado",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "Coincidencia 69B",
+      "taxpayer_69b_status": "Estatus 69B",
+      "taxpayer_69b_tax_id": "RFC 69B",
+      "taxpayer_69b_name": "Nombre 69B",
+      "sat_global_official_number": "No. oficio",
+      "sat_global_official_date": "Fecha oficio",
+      "presumption_number": "No. presunción",
+      "presumption_date": "Fecha presunción"
+    },
+    "title": "Clientes"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "tax_address": "Tax Address",
+      "rfc": "RFC",
+      "email": "Email",
+      "phone": "Phone",
+      "type_of_person": "Type of person",
+      "status": "Status",
+      "actions": "Actions",
+
+      "created_at": "Created",
+      "updated_at": "Updated",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "69B Match",
+      "taxpayer_69b_status": "69B Status",
+      "taxpayer_69b_tax_id": "69B Tax ID",
+      "taxpayer_69b_name": "69B Name",
+      "sat_global_official_number": "Official No.",
+      "sat_global_official_date": "Official Date",
+      "presumption_number": "Presumption No.",
+      "presumption_date": "Presumption Date"
+    },
+    "labels": {
+      "name": "Name",
+      "tax_address": "Tax Address",
+      "rfc": "RFC",
+      "type_of_person": "Type of person",
+      "email": "Email",
+      "phone": "Phone",
+      "status": "Status",
+
+      "created_at": "Created",
+      "updated_at": "Updated",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "69B Match",
+      "taxpayer_69b_status": "69B Status",
+      "taxpayer_69b_tax_id": "69B Tax ID",
+      "taxpayer_69b_name": "69B Name",
+      "sat_global_official_number": "Official No.",
+      "sat_global_official_date": "Official Date",
+      "presumption_number": "Presumption No.",
+      "presumption_date": "Presumption Date"
+    },
+    "title": "Customers"
+  }
+}

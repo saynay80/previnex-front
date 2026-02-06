@@ -1,0 +1,8 @@
+[
+  { "key": "FORPAG.EF", "name": "Efectivo", "status_id": 1 },
+  { "key": "FORPAG.TE", "name": "Transferencia electrónica", "status_id": 1 },
+  { "key": "FORPAG.LC", "name": "Letra de cambio", "status_id": 1 },
+  { "key": "FORPAG.CC", "name": "Carta de crédito", "status_id": 1 },
+  { "key": "FORPAG.CH", "name": "Cheque", "status_id": 1 },
+  { "key": "FORPAG.OT", "name": "Otro tipo de pago", "status_id": 1 }
+]

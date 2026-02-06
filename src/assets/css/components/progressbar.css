@@ -1,0 +1,95 @@
+@keyframes wiggleCart {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-2deg); }
+  75% { transform: rotate(2deg); }
+}
+
+@keyframes dropBounce {
+  0% { transform: translateY(-20px); opacity: 1; }
+  40% { transform: translateY(60px); opacity: 0.9; }
+  60% { transform: translateY(45px); }
+  80% { transform: translateY(65px); }
+  100% { transform: translateY(60px); opacity: 0; }
+}
+
+@keyframes shine {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.progressbar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(3px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progressbar-box {
+  width: 100%;
+  max-width: 1400px;
+  text-align: center;
+  padding: 2rem;
+  border-radius: 16px;
+  background: transparent;
+  position: relative;
+  overflow: visible;
+}
+
+.progressbar-floating-group {
+  position: relative;
+  width: 200px;
+  height: 160px;
+  margin-bottom: 10px;
+  transition: left 0.4s ease-in-out;
+}
+
+.progressbar-icon {
+  position: absolute;
+  top: -10px;
+  width: 24px;
+  height: 24px;
+  animation: dropBounce 1.4s ease-out forwards;
+  pointer-events: none;
+}
+
+.progressbar-cart-icon {
+  position: absolute;
+  top: 0;
+  left: 40px;
+}
+
+.progressbar-container {
+  width: 100%;
+  height: 50px;
+  border-radius: 25px;
+  background: #e0e0e0;
+  overflow: visible;
+  position: relative;
+  box-shadow: inset 0 3px 6px rgba(0,0,0,0.1), 0 3px 10px rgba(0,0,0,0.15);
+}
+
+.progressbar-bar {
+  height: 100%;
+  border-radius: 25px;
+  background: linear-gradient(90deg, #3D0C5E, #5B1C82);
+  background-size: 200% 100%;
+  animation: shine 2s linear infinite;
+  transition: width 0.4s ease-in-out;
+  position: relative;
+}
+
+.progressbar-text {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+}

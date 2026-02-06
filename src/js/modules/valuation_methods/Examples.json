@@ -1,0 +1,8 @@
+[
+  { "key": "VALADU.VTM", "name": "Valor de transacción", "status_id": 1 },
+  { "key": "VALADU.VMI", "name": "Valor de transacción de las mercancías idénticas", "status_id": 1 },
+  { "key": "VALADU.VMS", "name": "Valor de transacción de las mercancías similares", "status_id": 1 },
+  { "key": "VALADU.VPU", "name": "Valor de precio unitario de venta", "status_id": 1 },
+  { "key": "VALADU.VR", "name": "Valor reconstruido de las mercancías importadas", "status_id": 1 },
+  { "key": "VALADU.A78", "name": "Valor determinado conforme a lo establecido en el artículo 78", "status_id": 1 }
+]

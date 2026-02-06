@@ -1,0 +1,34 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estatus",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estatus"
+    },
+    "title": "Unidades de negocio"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status"
+    },
+    "title": "Business units"
+  }
+}

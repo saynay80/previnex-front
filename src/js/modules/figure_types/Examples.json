@@ -1,0 +1,7 @@
+[
+  { "key": "TIPFIG.AG", "description": "Agente aduanal", "status_id": 1 },
+  { "key": "TIPFIG.TR", "description": "Transportista", "status_id": 1 },
+  { "key": "TIPFIG.DE", "description": "Depositario", "status_id": 1 },
+  { "key": "TIPFIG.CO", "description": "Consignatario", "status_id": 1 },
+  { "key": "TIPFIG.OT", "description": "Otro", "status_id": 1 }
+]

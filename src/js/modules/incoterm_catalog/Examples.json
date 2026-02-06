@@ -1,0 +1,82 @@
+[
+  {
+    "key": "TIPINC.CFR",
+    "description": "CFR - Coste y flete (puerto de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.CIF",
+    "description": "CIF - Coste, seguro y flete (puerto de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.CPT",
+    "description": "CPT - Transporte pagado hasta (el lugar de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.CIP",
+    "description": "CIP - Transporte y seguro pagados hasta (lugar de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DAP",
+    "description": "DAP - Entregada en lugar.",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DDP",
+    "description": "DDP - Entregada derechos pagados (lugar de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DPU",
+    "description": "DPU - Entregada y descargada en el lugar acordado.",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.EXW",
+    "description": "EXW - En fábrica (lugar convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.FCA",
+    "description": "FCA - Franco transportista (lugar designado).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.FAS",
+    "description": "FAS - Franco al costado del buque (puerto de carga convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.FOB",
+    "description": "FOB - Franco a bordo (puerto de carga convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DAF",
+    "description": "DAF - Entregada en frontera (lugar convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DAT",
+    "description": "DAT - Entregada en terminal.",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DES",
+    "description": "DES - Entregada sobre buque (puerto de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DEQ",
+    "description": "DEQ - Entregada en muelle (puerto de destino convenido).",
+    "status_id": 1
+  },
+  {
+    "key": "TIPINC.DDU",
+    "description": "DDU - Entregada derechos no pagados (lugar de destino convenido).",
+    "status_id": 1
+  }
+]

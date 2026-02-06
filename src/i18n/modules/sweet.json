@@ -1,0 +1,48 @@
+{
+    "spa": {
+      "sweet": {
+        "defaults": {
+          "title": "Nueva Notificación"
+        },
+        "buttons": {
+          "confirm": "Sí, confirmar",
+          "cancel": "Cancelar"
+        },
+        "messages": {
+          "success": "Operación exitosa",
+          "error": "Ocurrió un error"
+        }
+      }
+    },
+    "eng": {
+      "sweet": {
+        "defaults": {
+          "title": "New Notification"
+        },
+        "buttons": {
+          "confirm": "Yes, confirm",
+          "cancel": "Cancel"
+        },
+        "messages": {
+          "success": "Operation successful",
+          "error": "An error occurred"
+        }
+      }
+    },
+    "zho": {
+      "sweet": {
+        "defaults": {
+          "title": "新通知"
+        },
+        "buttons": {
+          "confirm": "是的，确认",
+          "cancel": "取消"
+        },
+        "messages": {
+          "success": "操作成功",
+          "error": "发生错误"
+        }
+      }
+    }
+  }
+  

@@ -1,0 +1,46 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "address_line": "Dirección",
+      "city": "Ciudad",
+      "state": "Estado",
+      "zip_code": "Código postal",
+      "country_id": "País",
+      "status": "Estatus",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "address_line": "Dirección",
+      "city": "Ciudad",
+      "state": "Estado",
+      "zip_code": "Código postal",
+      "country_id": "País",
+      "status": "Estatus"
+    },
+    "title": "Direcciones"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "address_line": "Address",
+      "city": "City",
+      "state": "State",
+      "zip_code": "ZIP Code",
+      "country_id": "Country",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "address_line": "Address",
+      "city": "City",
+      "state": "State",
+      "zip_code": "ZIP Code",
+      "country_id": "Country",
+      "status": "Status"
+    },
+    "title": "Addresses"
+  }
+}

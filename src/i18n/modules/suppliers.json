@@ -1,0 +1,65 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "description": "Descripción",
+      "address": "Dirección",
+      "phone": "Teléfono",
+      "tax_id": "RFC",
+      "email": "Correo electrónico",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "description": "Descripción",
+      "address": "Dirección",
+      "phone": "Teléfono",
+      "tax_id": "RFC",
+      "email": "Correo electrónico",
+      "status": "Estado"
+    },
+    "title": "Proveedores"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "description": "Description",
+      "address": "Address",
+      "phone": "Phone",
+      "tax_id": "Tax ID",
+      "email": "Email",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "description": "Description",
+      "address": "Address",
+      "phone": "Phone",
+      "tax_id": "Tax ID",
+      "email": "Email",
+      "status": "Status"
+    },
+    "title": "Suppliers"
+  },
+  "zho": {
+    "headers": {
+      "id": "ID",
+      "description": "描述",
+      "address": "地址",
+      "phone": "电话",
+      "tax_id": "税号",
+      "email": "邮箱",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "description": "描述",
+      "address": "地址",
+      "phone": "电话",
+      "tax_id": "税号",
+      "email": "邮箱",
+      "status": "状态"
+    },
+    "title": "供应商"
+  }
+}

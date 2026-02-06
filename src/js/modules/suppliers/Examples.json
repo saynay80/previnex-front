@@ -1,0 +1,42 @@
+[
+  {
+    "description": "Suministros Industriales del Norte",
+    "address": "Av. Insurgentes Sur 345, CDMX",
+    "phone": "5551234567",
+    "tax_id": "SIN120101AB1",
+    "email": "contacto@suministrosnorte.com",
+    "status_id": 1
+  },
+  {
+    "description": "Comercializadora La Imperial",
+    "address": "Blvd. Díaz Ordaz 102, Monterrey",
+    "phone": "8187654321",
+    "tax_id": "CIM110203BC2",
+    "email": "ventas@laimperial.mx",
+    "status_id": 1
+  },
+  {
+    "description": "Proveedores del Bajío SA",
+    "address": "Av. Universidad 785, Querétaro",
+    "phone": "4425558899",
+    "tax_id": "PDB090512CD3",
+    "email": "info@proveedoresbajio.com",
+    "status_id": 1
+  },
+  {
+    "description": "TecnoPartes y Accesorios",
+    "address": "Calle Reforma 221, Guadalajara",
+    "phone": "3338874551",
+    "tax_id": "TPA150301EF4",
+    "email": "soporte@tecnopartes.com",
+    "status_id": 1
+  },
+  {
+    "description": "Distribuidora Omega",
+    "address": "Av. López Mateos 1345, León",
+    "phone": "4779982211",
+    "tax_id": "DOM100720GH5",
+    "email": "contacto@omega.com.mx",
+    "status_id": 1
+  }
+]

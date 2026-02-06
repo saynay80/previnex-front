@@ -1,0 +1,56 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "key": "Clave",
+      "description": "Descripción",
+      "observation": "Observación",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "key": "Clave",
+      "description": "Descripción",
+      "observation": "Observación",
+      "status": "Estado"
+    },
+    "title": "Clave Pedimento"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "key": "Key",
+      "description": "Description",
+      "observation": "Observation",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "key": "Key",
+      "description": "Description",
+      "observation": "Observation",
+      "status": "Status"
+    },
+    "title": "Customs Key"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "key": "关键字",
+      "description": "描述",
+      "observation": "观察",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "key": "关键字",
+      "description": "描述",
+      "observation": "观察",
+      "status": "状态"
+    },
+    "title": "海关密钥"
+  }
+}

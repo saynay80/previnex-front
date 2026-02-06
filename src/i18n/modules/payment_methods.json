@@ -1,0 +1,47 @@
+{
+  "spa": {
+    "title": "Formas de pago",
+    "headers": {
+      "id": "ID",
+      "key": "Clave",
+      "name": "Descripción",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "key": "Clave",
+      "name": "Descripción",
+      "status": "Estado"
+    }
+  },
+  "eng": {
+    "title": "Payment methods",
+    "headers": {
+      "id": "ID",
+      "key": "Key",
+      "name": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "key": "Key",
+      "name": "Description",
+      "status": "Status"
+    }
+  },
+  "zho": {
+    "title": "付款方式",
+    "headers": {
+      "id": "ID",
+      "key": "代码",
+      "name": "描述",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "key": "代码",
+      "name": "描述",
+      "status": "状态"
+    }
+  }
+}

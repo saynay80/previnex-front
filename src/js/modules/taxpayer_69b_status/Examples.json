@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Definitivo",
+    "status_id": 1
+  },
+  {
+    "name": "Sentencia Favorable",
+    "status_id": 1
+  },
+  {
+    "name": "Desvirtuado",
+    "status_id": 1
+  },
+  {
+    "name": "Presunto",
+    "status_id": 1
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "key": "INCRE.CG",
+    "description": "Comisiones y gastos de corretaje, excepto comisiones de compra.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.CE",
+    "description": "Costo de los envases o embalajes que formen un todo con las mercancías.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.GT",
+    "description": "Gastos de embalaje (mano de obra y/o materiales).",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.GS",
+    "description": "Gastos de transporte, seguros y conexos (como manejo, carga y descarga) erogados antes de los momentos señalados en el artículo 56, fracción I de la Ley.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.MP",
+    "description": "Materiales, piezas y elementos, partes y artículos análogos incorporados a las mercancías importadas.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.HM",
+    "description": "Herramientas, matrices, moldes y elementos análogos utilizados para la producción de las mercancías importadas.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.MC",
+    "description": "Materiales consumidos en la producción de las mercancías importadas.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.TI",
+    "description": "Trabajos de ingeniería, creación y perfeccionamiento, artísticos, diseños, planos y croquis realizados fuera del territorio nacional que sean necesarios para la producción de las mercancías importadas.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.RD",
+    "description": "Las regalías y derechos de licencia a pagar como condición de la venta de las mercancías a importar, que no estén incluidos en el precio pagado.",
+    "status_id": 1
+  },
+  {
+    "key": "INCRE.VC",
+    "description": "Valor de cualquier parte del producto de la enajenación, cesión o utilización, posteriores a la importación, que se revierta directa o indirectamente al vendedor.",
+    "status_id": 1
+  }
+]

@@ -1,0 +1,90 @@
+{
+    "spa": {
+      "status": {
+        "badges": {
+          "active": "Activo",
+          "inactive": "Inactivo",
+          "unknown": "Desconocido"
+        },
+        "change": {
+          "confirm": {
+            "delete-title": "¿Estás seguro de Inactivarlo?",
+            "delete-text": "Este registro será Inactivado.",
+            "restore-title": "¿Estás seguro de activar?",
+            "restore-text": "Este registro será reactivado.",
+            "cancel": "Cancelar"
+          },
+          "success": {
+            "deleted-title": "Inactivado",
+            "deleted-text": "El registro ha sido Inactivado correctamente.",
+            "restored-title": "Activado",
+            "restored-text": "El registro ha sido activado correctamente."
+          },
+          "error": {
+            "title": "Error",
+            "text": "Hubo un problema al cambiar el estado."
+          },
+          "loading": "Procesando..."
+        }
+      }
+    },
+    "eng": {
+      "status": {
+        "badges": {
+          "active": "Active",
+          "inactive": "Inactive",
+          "unknown": "Unknown"
+        },
+        "change": {
+          "confirm": {
+            "delete-title": "Are you sure you want to disable it?",
+            "delete-text": "This record will be Inactive.",
+            "restore-title": "Are you sure you want to Active?",
+            "restore-text": "This record will be Reactivated.",
+            "cancel": "Cancel"
+          },
+          "success": {
+            "deleted-title": "Inactive",
+            "deleted-text": "The record has been successfully Inactive.",
+            "restored-title": "Reactivated",
+            "restored-text": "The record has been successfully Reactivated."
+          },
+          "error": {
+            "title": "Error",
+            "text": "There was a problem changing the status."
+          },
+          "loading": "Processing..."
+        }
+      }
+    },
+    "zho": {
+      "status": {
+        "badges": {
+          "active": "启用",
+          "inactive": "停用",
+          "unknown": "未知"
+        },
+        "change": {
+          "confirm": {
+            "delete-title": "你确定要删除吗？",
+            "delete-text": "此记录将被停用。",
+            "restore-title": "你确定要还原吗？",
+            "restore-text": "此记录将被重新启用。",
+            "cancel": "取消"
+          },
+          "success": {
+            "deleted-title": "已删除",
+            "deleted-text": "记录已成功删除。",
+            "restored-title": "已还原",
+            "restored-text": "记录已成功还原。"
+          },
+          "error": {
+            "title": "错误",
+            "text": "更改状态时出错。"
+          },
+          "loading": "处理中..."
+        }
+      }
+    }
+  }
+  

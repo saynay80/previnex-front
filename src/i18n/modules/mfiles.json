@@ -1,0 +1,618 @@
+{
+  "spa": {
+    "title": "Archivos M",
+    "messages": {
+      "reading_grouping": "Leyendo y agrupando paquetes…",
+      "reading_hint": "Separando registros 551–558 y construyendo la vista previa.",
+      "could_not_process": "No se pudo procesar el archivo",
+      "no_data_title": "Aún no hay datos cargados",
+      "no_data_hint": "Sube un Archivo M válido para mostrar los paquetes detectados."
+    },
+    "summary": {
+      "title": "Resumen",
+      "meta": "Pedimentos: {pedimentos} • Paquetes: {packages} • Líneas: {lines}"
+    },
+    "general": {
+      "title": "Registros generales por pedimento (500–510)",
+      "subtitle": "Encabezado y registros generales detectados en el archivo.",
+      "badges": {
+        "pedimentos": "Pedimentos: {count}",
+        "packages": "Paquetes: {count}",
+        "packages_for_ped": "Paquetes: {count}",
+        "reference_503": "Referencia (503): {value}",
+        "rfc": "RFC: {value}"
+      }
+    },
+    "sections": {
+      "header": "Encabezado",
+      "cove_dates": "COVE / Fechas",
+      "identifiers": "Documentos",
+      "contributions": "Contribuciones",
+      "amounts": "Importes",
+      "bases": "Bases"
+    },
+    "labels": {
+      "empty": "—",
+      "patent": "Patente",
+      "customs_office": "Aduana de despacho",
+      "importer": "Importador",
+      "country": "País",
+      "exchange_rate": "Tipo de cambio",
+      "gross_weight": "Peso bruto",
+      "reference_source": "Origen de referencia",
+      "cfdi_issuer_tax_id": "RFC emisor CFDI",
+      "date_505": "Fecha (505)",
+      "cove_505": "COVE (505)",
+      "incoterm_505": "Incoterm (505)",
+      "supplier_505": "Proveedor (505)",
+      "records_506": "Registros 506",
+      "record": "Registro"
+    },
+    "tables": {
+      "identifiers": {
+        "key": "Clave",
+        "value": "Valor",
+        "comp1": "Comp 1",
+        "comp2": "Comp 2",
+        "comp3": "Comp 3"
+      },
+      "amounts_509": {
+        "code": "Código",
+        "amount": "Importe",
+        "pay_method": "Forma de pago"
+      },
+      "bases_510": {
+        "code": "Código",
+        "rate": "Tasa",
+        "base": "Base"
+      }
+    },
+    "notes": {
+      "record_511_not_displayed": "Nota: El registro 511 (observaciones) no se muestra aquí."
+    },
+    "set_card": {
+      "package_badge": "Paquete #{id}",
+      "badges": {
+        "pedimento": "Pedimento: {value}",
+        "referencia": "Referencia: {value}",
+        "guia": "Guía: {value}"
+      },
+      "intro": "Este paquete agrupa los registros 551, 554, 556, 557 y 558 que pertenecen al mismo conjunto de información.",
+      "sections": {
+        "s558": {
+          "title": "558 - Tracking / Guía y datos del consignatario",
+          "subtitle": "Se extrae GUIA, VALOR, MONEDA, NOMBRE y RFC/CURP del texto del registro 558."
+        },
+        "s551": {
+          "title": "551 - Mercancía (partida)",
+          "subtitle": "Descripción y valores principales de la mercancía del registro 551."
+        },
+        "s554": {
+          "title": "554 - Normas",
+          "subtitle": "Cada 554 representa una norma/regla asociada a la partida.",
+          "empty": "Sin registros 554 en este paquete.",
+          "badge": "Norma #{id}"
+        },
+        "s556": {
+          "title": "556 - Cantidades",
+          "subtitle": "Registros de cantidad y factor de conversión.",
+          "empty": "Sin registros 556 en este paquete.",
+          "badge": "Cantidad #{id}"
+        },
+        "s557": {
+          "title": "557 - Tasas / Valores",
+          "subtitle": "Registros de tasa y valor relacionados al paquete.",
+          "empty": "Sin registros 557 en este paquete.",
+          "badge": "Tasa #{id}"
+        }
+      }
+    },
+    "sets_cards": {
+      "toolbar": {
+        "showing": "Mostrando {start}–{end} de {total}",
+        "filter_active": "Filtro activo",
+        "no_filter": "Sin filtro",
+        "clear": "Limpiar",
+        "search_placeholder": "Buscar tracking, partida, posición, pedimento o clave de producto..."
+      },
+      "pagination": {
+        "view_prev": "Ver {count} anteriores",
+        "view_next": "Ver {count} siguientes"
+      },
+      "general_block": {
+        "title": "Registros generales (500–510)",
+        "subtitle": "Se muestra solo en el primer bloque.",
+        "badges": {
+          "pedimentos": "Pedimentos: {count}",
+          "packages": "Paquetes: {count}",
+          "lines": "Líneas: {count}",
+          "reference": "Referencia: {value}"
+        },
+        "sections": {
+          "header": "Encabezado",
+          "cove": "COVE"
+        },
+        "hint": "Los registros 506/507/509/510 se guardan y se enviarán al backend incluso si algunas columnas vienen vacías."
+      },
+      "end": {
+        "title": "Fin de resultados",
+        "subtitle": "No hay más paquetes para mostrar."
+      }
+    },
+    "upload": {
+      "modal": {
+        "title": "Subir Archivo M"
+      },
+      "buttons": {
+        "saving": "Guardando...",
+        "save": "Guardar",
+        "download_json": "Descargar JSON",
+        "clear": "Limpiar"
+      },
+      "step1": {
+        "badge": "1) Selección de archivo",
+        "no_extension": "Sin extensión: se trata como .txt",
+        "hint": "Después de cargar un archivo, el dropzone se oculta. Usa \"Limpiar\" para cargar otro archivo.",
+        "file_loaded": "Archivo cargado",
+        "clear_and_load_another": "Limpiar y cargar otro"
+      },
+      "step2": {
+        "badge": "2) Paquetes detectados",
+        "packages_badge": "{count} paquete{plural}"
+      },
+      "errors": {
+        "read_format_title": "Error de lectura / formato",
+        "view": "Ver"
+      },
+      "alerts": {
+        "invalid_file": {
+          "title": "Archivo inválido",
+          "text": "El archivo no coincide con el formato esperado de Archivo M."
+        },
+        "no_packages": {
+          "title": "Sin paquetes",
+          "text": "No se detectaron paquetes para guardar."
+        },
+        "save_failed": {
+          "title": "Error al guardar",
+          "text": "Ocurrió un error al guardar."
+        },
+        "unexpected_save_error": {
+          "text": "Error inesperado al guardar."
+        },
+        "saved": {
+          "title": "Guardado",
+          "text": "Procesados: {processed} | Fallidos: {failed}"
+        },
+        "no_data": {
+          "title": "Sin datos",
+          "text": "Carga un archivo válido primero para generar el JSON."
+        },
+        "error": {
+          "title": "Error",
+          "text": "No se pudo generar el archivo JSON."
+        }
+      }
+    }
+  },
+  "eng": {
+    "title": "M Files",
+    "messages": {
+      "reading_grouping": "Reading and grouping packages…",
+      "reading_hint": "Splitting records 551–558 and building the preview.",
+      "could_not_process": "Could not process the file",
+      "no_data_title": "No data loaded yet",
+      "no_data_hint": "Upload a valid M File to display the detected packages."
+    },
+    "summary": {
+      "title": "Summary",
+      "meta": "Pedimentos: {pedimentos} • Packages: {packages} • Lines: {lines}"
+    },
+    "general": {
+      "title": "General records by pedimento (500–510)",
+      "subtitle": "Header and general records detected in the file.",
+      "badges": {
+        "pedimentos": "Pedimentos: {count}",
+        "packages": "Packages: {count}",
+        "packages_for_ped": "Packages: {count}",
+        "reference_503": "Reference (503): {value}",
+        "rfc": "RFC: {value}"
+      }
+    },
+    "sections": {
+      "header": "Header",
+      "cove_dates": "COVE / Dates",
+      "identifiers": "Identifiers",
+      "contributions": "Contributions",
+      "amounts": "Amounts",
+      "bases": "Bases"
+    },
+    "labels": {
+      "empty": "—",
+      "patent": "Patent",
+      "customs_office": "Customs office",
+      "importer": "Importer",
+      "country": "Country",
+      "exchange_rate": "Exchange rate",
+      "gross_weight": "Gross weight",
+      "reference_source": "Reference source",
+      "cfdi_issuer_tax_id": "CFDI issuer tax id",
+      "date_505": "Date (505)",
+      "cove_505": "COVE (505)",
+      "incoterm_505": "Incoterm (505)",
+      "supplier_505": "Supplier (505)",
+      "records_506": "Records 506",
+      "record": "Record"
+    },
+    "tables": {
+      "identifiers": {
+        "key": "Key",
+        "value": "Value",
+        "comp1": "Comp 1",
+        "comp2": "Comp 2",
+        "comp3": "Comp 3"
+      },
+      "amounts_509": {
+        "code": "Code",
+        "amount": "Amount",
+        "pay_method": "Pay method"
+      },
+      "bases_510": {
+        "code": "Code",
+        "rate": "Rate",
+        "base": "Base"
+      }
+    },
+    "notes": {
+      "record_511_not_displayed": "Note: Record 511 (remarks) is not displayed here."
+    },
+    "set_card": {
+      "package_badge": "Package #{id}",
+      "badges": {
+        "pedimento": "Pedimento: {value}",
+        "referencia": "Reference: {value}",
+        "guia": "Guide: {value}"
+      },
+      "intro": "This package groups records 551, 554, 556, 557 and 558 that belong to the same set of information.",
+      "sections": {
+        "s558": {
+          "title": "558 - Tracking / Guide and consignee data",
+          "subtitle": "GUIDE, VALUE, CURRENCY, NAME and RFC/CURP are extracted from the 558 record text."
+        },
+        "s551": {
+          "title": "551 - Merchandise (item/part)",
+          "subtitle": "Description and main values of the merchandise from record 551."
+        },
+        "s554": {
+          "title": "554 - Regulations",
+          "subtitle": "Each 554 represents a regulation/rule associated with the item.",
+          "empty": "No 554 records in this package.",
+          "badge": "Regulation #{id}"
+        },
+        "s556": {
+          "title": "556 - Quantities",
+          "subtitle": "Quantity records and conversion factor.",
+          "empty": "No 556 records in this package.",
+          "badge": "Quantity #{id}"
+        },
+        "s557": {
+          "title": "557 - Rates / Values",
+          "subtitle": "Rate and value records related to the package.",
+          "empty": "No 557 records in this package.",
+          "badge": "Rate #{id}"
+        }
+      }
+    },
+    "sets_cards": {
+      "toolbar": {
+        "showing": "Showing {start}–{end} of {total}",
+        "filter_active": "Filter active",
+        "no_filter": "No filter",
+        "clear": "Clear",
+        "search_placeholder": "Search tracking, part number, position, pedimento, or product key..."
+      },
+      "pagination": {
+        "view_prev": "View previous {count}",
+        "view_next": "View next {count}"
+      },
+      "general_block": {
+        "title": "General records (500–510)",
+        "subtitle": "Displayed in the first batch only.",
+        "badges": {
+          "pedimentos": "Pedimentos: {count}",
+          "packages": "Packages: {count}",
+          "lines": "Lines: {count}",
+          "reference": "Reference: {value}"
+        },
+        "sections": {
+          "header": "Header",
+          "cove": "COVE"
+        },
+        "hint": "Records 506/507/509/510 are stored and will be sent to backend even if some columns are empty."
+      },
+      "end": {
+        "title": "End of results",
+        "subtitle": "No more packages to show."
+      }
+    },
+    "upload": {
+      "modal": {
+        "title": "Upload M File"
+      },
+      "buttons": {
+        "saving": "Saving...",
+        "save": "Save",
+        "download_json": "Download JSON",
+        "clear": "Clear"
+      },
+      "step1": {
+        "badge": "1) File selection",
+        "no_extension": "No extension: treated as .txt",
+        "hint": "After loading a file, the dropzone is hidden. Use \"Clear\" to load another file.",
+        "file_loaded": "File loaded",
+        "clear_and_load_another": "Clear and load another"
+      },
+      "step2": {
+        "badge": "2) Detected packages",
+        "packages_badge": "{count} package{plural}"
+      },
+      "errors": {
+        "read_format_title": "Read / format error",
+        "view": "View"
+      },
+      "alerts": {
+        "invalid_file": {
+          "title": "Invalid file",
+          "text": "The file does not match the expected M File format."
+        },
+        "too_many_files": {
+          "title": "Too many files",
+          "text": "You can upload up to {max} file(s)."
+        },
+        "no_packages": {
+          "title": "No packages",
+          "text": "No packages were detected to be saved."
+        },
+        "save_failed": {
+          "title": "Save failed",
+          "text": "An error occurred while saving."
+        },
+        "unexpected_save_error": {
+          "text": "Unexpected error while saving."
+        },
+        "saved": {
+          "title": "Saved",
+          "text": "Processed: {processed} | Failed: {failed}"
+        },
+        "no_data": {
+          "title": "No data",
+          "text": "Load a valid file first to generate the JSON."
+        },
+        "error": {
+          "title": "Error",
+          "text": "Could not generate the JSON file."
+        }
+      }
+    },
+    "dropzone": {
+      "messages": {
+        "error-title": "Upload error",
+        "invalid-type": "Invalid file type.",
+        "too-many-files": "Too many files. Max: {max}",
+        "drag": "Drag and drop the file here, or click to select",
+        "drop": "Drop the file to upload",
+        "hint-single": "Only 1 file is allowed.",
+        "hint-multiple": "You can upload up to {max} files.",
+        "selected-files-title": "Selected files"
+      }
+    }
+  },
+  "zho": {
+    "title": "M 文件",
+    "messages": {
+      "reading_grouping": "正在读取并分组包裹…",
+      "reading_hint": "拆分 551–558 记录并生成预览。",
+      "could_not_process": "无法处理文件",
+      "no_data_title": "尚未加载数据",
+      "no_data_hint": "上传有效的 M 文件以显示检测到的包裹。"
+    },
+    "summary": {
+      "title": "摘要",
+      "meta": "报关单: {pedimentos} • 包裹: {packages} • 行数: {lines}"
+    },
+    "general": {
+      "title": "按报关单的通用记录 (500–510)",
+      "subtitle": "文件中检测到的表头与通用记录。",
+      "badges": {
+        "pedimentos": "报关单: {count}",
+        "packages": "包裹: {count}",
+        "packages_for_ped": "包裹: {count}",
+        "reference_503": "参考号 (503): {value}",
+        "rfc": "RFC: {value}"
+      }
+    },
+    "sections": {
+      "header": "表头",
+      "cove_dates": "COVE / 日期",
+      "identifiers": "标识符",
+      "contributions": "税费",
+      "amounts": "金额",
+      "bases": "计税基数"
+    },
+    "labels": {
+      "empty": "—",
+      "patent": "报关行专利号",
+      "customs_office": "通关海关",
+      "importer": "进口商",
+      "country": "国家",
+      "exchange_rate": "汇率",
+      "gross_weight": "毛重",
+      "reference_source": "参考来源",
+      "cfdi_issuer_tax_id": "CFDI 开具方税号",
+      "date_505": "日期 (505)",
+      "cove_505": "COVE (505)",
+      "incoterm_505": "Incoterm (505)",
+      "supplier_505": "供应商 (505)",
+      "records_506": "506 记录",
+      "record": "记录"
+    },
+    "tables": {
+      "identifiers": {
+        "key": "键",
+        "value": "值",
+        "comp1": "补充 1",
+        "comp2": "补充 2",
+        "comp3": "补充 3"
+      },
+      "amounts_509": {
+        "code": "代码",
+        "amount": "金额",
+        "pay_method": "支付方式"
+      },
+      "bases_510": {
+        "code": "代码",
+        "rate": "税率",
+        "base": "基数"
+      }
+    },
+    "notes": {
+      "record_511_not_displayed": "注：此处不显示 511 记录（备注）。"
+    },
+    "set_card": {
+      "package_badge": "包裹 #{id}",
+      "badges": {
+        "pedimento": "报关单: {value}",
+        "referencia": "参考号: {value}",
+        "guia": "运单号: {value}"
+      },
+      "intro": "此包裹将属于同一信息集合的 551、554、556、557、558 记录进行分组。",
+      "sections": {
+        "s558": {
+          "title": "558 - 运单 / 运单号与收货人信息",
+          "subtitle": "从 558 记录文本中提取 运单号、金额、币种、姓名 与 RFC/CURP。"
+        },
+        "s551": {
+          "title": "551 - 货物（项目/分项）",
+          "subtitle": "551 记录中的货物描述与主要数值。"
+        },
+        "s554": {
+          "title": "554 - 规范",
+          "subtitle": "每条 554 代表与该项目关联的一条规范/规则。",
+          "empty": "此包裹没有 554 记录。",
+          "badge": "规范 #{id}"
+        },
+        "s556": {
+          "title": "556 - 数量",
+          "subtitle": "数量记录与换算系数。",
+          "empty": "此包裹没有 556 记录。",
+          "badge": "数量 #{id}"
+        },
+        "s557": {
+          "title": "557 - 税率 / 数值",
+          "subtitle": "与该包裹相关的税率与数值记录。",
+          "empty": "此包裹没有 557 记录。",
+          "badge": "税率 #{id}"
+        }
+      }
+    },
+    "sets_cards": {
+      "toolbar": {
+        "showing": "显示 {start}–{end} / 共 {total}",
+        "filter_active": "筛选已启用",
+        "no_filter": "未筛选",
+        "clear": "清除",
+        "search_placeholder": "搜索 运单号、分项、位置、报关单或产品键..."
+      },
+      "pagination": {
+        "view_prev": "查看上一个 {count}",
+        "view_next": "查看下一个 {count}"
+      },
+      "general_block": {
+        "title": "通用记录 (500–510)",
+        "subtitle": "仅在第一批中显示。",
+        "badges": {
+          "pedimentos": "报关单: {count}",
+          "packages": "包裹: {count}",
+          "lines": "行数: {count}",
+          "reference": "参考号: {value}"
+        },
+        "sections": {
+          "header": "表头",
+          "cove": "COVE"
+        },
+        "hint": "即使某些列为空，506/507/509/510 记录也会被保存并发送到后端。"
+      },
+      "end": {
+        "title": "结果结束",
+        "subtitle": "没有更多包裹可显示。"
+      }
+    },
+    "upload": {
+      "modal": {
+        "title": "上传 M 文件"
+      },
+      "buttons": {
+        "saving": "正在保存...",
+        "save": "保存",
+        "download_json": "下载 JSON",
+        "clear": "清除"
+      },
+      "step1": {
+        "badge": "1) 文件选择",
+        "no_extension": "无扩展名：按 .txt 处理",
+        "hint": "加载文件后，拖拽区域会隐藏。使用“清除”加载另一个文件。",
+        "file_loaded": "文件已加载",
+        "clear_and_load_another": "清除并加载另一个"
+      },
+      "step2": {
+        "badge": "2) 已检测到的包裹",
+        "packages_badge": "{count} 个包裹{plural}"
+      },
+      "errors": {
+        "read_format_title": "读取 / 格式错误",
+        "view": "查看"
+      },
+      "alerts": {
+        "invalid_file": {
+          "title": "文件无效",
+          "text": "该文件不符合预期的 M 文件格式。"
+        },
+        "no_packages": {
+          "title": "没有包裹",
+          "text": "未检测到可保存的包裹。"
+        },
+        "save_failed": {
+          "title": "保存失败",
+          "text": "保存时发生错误。"
+        },
+        "unexpected_save_error": {
+          "text": "保存时发生意外错误。"
+        },
+        "saved": {
+          "title": "已保存",
+          "text": "已处理: {processed} | 失败: {failed}"
+        },
+        "no_data": {
+          "title": "没有数据",
+          "text": "请先加载有效文件再生成 JSON。"
+        },
+        "error": {
+          "title": "错误",
+          "text": "无法生成 JSON 文件。"
+        }
+      }
+    },
+    "dropzone": {
+      "messages": {
+        "error-title": "上传错误",
+        "invalid-type": "文件类型无效。",
+        "too-many-files": "文件数量过多。最大: {max}",
+        "drag": "将文件拖拽到此处，或点击选择",
+        "drop": "松开以上传文件",
+        "hint-single": "仅允许 1 个文件。",
+        "hint-multiple": "最多可上传 {max} 个文件。",
+        "selected-files-title": "已选择的文件"
+      }
+    }
+  }
+}

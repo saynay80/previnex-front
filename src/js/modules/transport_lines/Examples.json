@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Transportes Rápidos del Centro",
+    "description": "Línea de transporte nacional",
+    "address": "Av. Siempre Viva 742, CDMX",
+    "zip_code": "01234",
+    "phone": "5551234567",
+    "tax_id": "TRC010101AB1",
+    "email": "contacto@transportesrc.com"
+  },
+  {
+    "name": "Logística del Bajío",
+    "description": "Transporte regional",
+    "address": "Blvd. Insurgentes 500, León, GTO",
+    "zip_code": "37000",
+    "phone": "4771234567",
+    "tax_id": "LBA010101BB2",
+    "email": "contacto@logisticabajio.com"
+  },
+  {
+    "name": "Carga Exprés del Norte",
+    "description": "Mensajería y paquetería",
+    "address": "Calz. Industria 200, MTY, NL",
+    "zip_code": "64000",
+    "phone": "8187654321",
+    "tax_id": "CEN010101CC3",
+    "email": "info@cargaexpresnorte.com"
+  }
+]

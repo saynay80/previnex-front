@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Guadalajara International Airport",
+    "code": "460",
+    "alias": "Guadalajara Jalisco"
+  },
+  {
+    "name": "Puerto Vallarta Seaport",
+    "code": "481",
+    "alias": "Puerto Vallarta Jalisco"
+  },
+  {
+    "name": "Monterrey International Airport",
+    "code": "510",
+    "alias": "Monterrey Nuevo Leon"
+  },
+  {
+    "name": "Ciudad Acuna Customs",
+    "code": "440",
+    "alias": "Ciudad Acuna Coahuila"
+  },
+  {
+    "name": "Torreon Customs",
+    "code": "462",
+    "alias": "Torreon Coahuila"
+  }
+]

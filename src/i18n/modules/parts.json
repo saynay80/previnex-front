@@ -1,0 +1,110 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "number": "Número",
+      "description_esp": "Descripción (ES)",
+      "description_eng": "Descripción (EN)",
+      "country_id": "País",
+      "unit_cost": "Costo unitario",
+      "fraction": "Fracción arancelaria",
+      "weight": "Peso",
+      "business_name": "Nombre comercial",
+      "description": "Descripción",
+      "status": "Estado",
+      "status_id": "Estado",
+      "user_id": "Usuario",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "number": "Número",
+      "description_esp": "Descripción (ES)",
+      "description_eng": "Descripción (EN)",
+      "country_id": "País",
+      "unit_cost": "Costo unitario",
+      "fraction": "Fracción arancelaria",
+      "weight": "Peso",
+      "business_name": "Nombre comercial",
+      "description": "Descripción",
+      "status": "Estado",
+      "status_id": "Estado",
+      "user_id": "Usuario"
+    },
+    "title": "Partes"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "number": "Number",
+      "description_esp": "Description (ES)",
+      "description_eng": "Description (EN)",
+      "country_id": "Country",
+      "unit_cost": "Unit cost",
+      "fraction": "Tariff fraction",
+      "weight": "Weight",
+      "business_name": "Business name",
+      "description": "Description",
+      "status": "Status",
+      "status_id": "Status",
+      "user_id": "User",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "number": "Number",
+      "description_esp": "Description (ES)",
+      "description_eng": "Description (EN)",
+      "country_id": "Country",
+      "unit_cost": "Unit cost",
+      "fraction": "Tariff fraction",
+      "weight": "Weight",
+      "business_name": "Business name",
+      "description": "Description",
+      "status": "Status",
+      "status_id": "Status",
+      "user_id": "User"
+    },
+    "title": "Parts"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "number": "编号",
+      "description_esp": "描述（西语）",
+      "description_eng": "描述（英语）",
+      "country_id": "国家",
+      "unit_cost": "单价",
+      "fraction": "税则号",
+      "weight": "重量",
+      "business_name": "商业名称",
+      "description": "描述",
+      "status": "状态",
+      "status_id": "状态",
+      "user_id": "用户",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "名称",
+      "number": "编号",
+      "description_esp": "描述（西语）",
+      "description_eng": "描述（英语）",
+      "country_id": "国家",
+      "unit_cost": "单价",
+      "fraction": "税则号",
+      "weight": "重量",
+      "business_name": "商业名称",
+      "description": "描述",
+      "status": "状态",
+      "status_id": "状态",
+      "user_id": "用户"
+    },
+    "title": "部件"
+  }
+}

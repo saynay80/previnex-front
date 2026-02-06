@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Importación",
+    "description": "Tipo de operación de importación",
+    "status_id": 1
+  },
+  {
+    "name": "Exportación",
+    "description": "Tipo de operación de exportación",
+    "status_id": 1
+  }
+]

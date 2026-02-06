@@ -1,0 +1,268 @@
+{
+    "spa": {
+        "title": "Facturas",
+        "headers": {
+            "provider": "Proveedor",
+            "origin_country": "País de origen",
+            "provider_address": "Domicilio proveedor",
+            "invoice_number": "Número de factura",
+            "invoice_date": "Fecha de factura",
+            "tax_id": "TAX-ID",
+            "incoterms": "Incoterms",
+            "operator": "Operador",
+            "rfc": "RFC",
+            "operator_fiscal_address": "Domicilio fiscal operador",
+            "items": "Partidas",
+            "desc_es": "Descripción (ES)",
+            "desc_en": "Descripción (EN)",
+            "qty": "Cantidad",
+            "unit": "Unidad",
+            "unit_price": "Precio unitario",
+            "currency": "Moneda",
+            "total_line": "Total",
+            "mark": "Mark",
+            "gross_weight": "Peso bruto",
+            "net_weight": "Peso neto",
+            "actions": "Acciones"
+        },
+        "labels": {
+            "upload_invoices": "Cargar facturas",
+            "step1": "Encabezado",
+            "step2": "Partidas",
+            "next": "Siguiente",
+            "edit_header": "Editar encabezado",
+            "save": "Guardar",
+            "cancel": "Cancelar",
+            "add": "Agregar",
+            "update": "Actualizar",
+            "edit": "Editar",
+            "remove": "Eliminar",
+            "actions": "Acciones",
+
+            "provider": "Proveedor",
+            "origin_country": "País de origen",
+            "provider_address": "Domicilio proveedor",
+            "invoice_number": "Número de factura",
+            "invoice_date": "Fecha de factura",
+            "tax_id": "TAX-ID",
+            "incoterms": "Incoterms",
+            "operator": "Operador",
+            "rfc": "RFC",
+            "operator_fiscal_address": "Domicilio fiscal operador",
+
+            "invoice": "N° Factura",
+            "date": "Fecha",
+
+            "items": "Partidas",
+            "total_items": "Total partidas",
+            "total": "Total",
+            "no_rows": "Sin partidas",
+
+            "desc_es": "Descripción Cove (Español)",
+            "desc_en": "Cove Description (English)",
+            "qty": "Cantidad",
+            "unit": "Medida",
+            "unit_price": "Precio unitario",
+            "currency": "Moneda",
+            "total_line": "Precio total",
+            "mark": "Mark",
+            "gross_weight": "Peso bruto",
+            "net_weight": "Peso neto",
+
+            "fix_errors": "Corrige los errores",
+            "fix_errors_detail": "Revisa los campos marcados antes de continuar.",
+            "missing_data": "Faltan datos",
+            "line_required": "Captura al menos Descripción (ES), Cantidad y Precio Unitario.",
+            "missing_lines": "Faltan partidas",
+            "missing_lines_detail": "Agrega al menos una partida antes de guardar.",
+            "saved": "Factura guardada",
+            "saved_detail": "La factura se registró correctamente.",
+            "save_error": "No se pudo guardar",
+            "save_error_detail": "Ocurrió un error inesperado al guardar la factura."
+        },
+        "messages": {
+            "created": "Factura creada correctamente",
+            "updated": "Factura actualizada correctamente",
+            "deleted": "Factura eliminada correctamente",
+            "status_changed": "Estatus de factura actualizado correctamente"
+        },
+        "validation": {
+            "provider_id": {
+                "required": "El proveedor es obligatorio"
+            },
+            "invoice_number": {
+                "required": "El número de factura es obligatorio"
+            },
+            "invoice_date": {
+                "required": "La fecha de factura es obligatoria"
+            },
+            "incoterms_id": {
+                "required": "El incoterm es obligatorio"
+            },
+            "operator_rfc": {
+                "required": "El RFC es obligatorio",
+                "format": "El RFC no tiene un formato válido"
+            },
+            "operator_fiscal_address": {
+                "required": "El domicilio fiscal es obligatorio"
+            },
+            "desc_es": {
+                "required": "La descripción (ES) es obligatoria"
+            },
+            "desc_en": {
+                "required": "La descripción (EN) es obligatoria"
+            },
+            "qty": {
+                "required": "La cantidad es obligatoria"
+            },
+            "unit_id": {
+                "required": "La unidad es obligatoria"
+            },
+            "unit_price": {
+                "required": "El precio unitario es obligatorio"
+            },
+            "currency_id": {
+                "required": "La moneda es obligatoria"
+            },
+            "gross_weight": {
+                "required": "El peso bruto es obligatorio"
+            },
+            "net_weight": {
+                "required": "El peso neto es obligatorio"
+            }
+        }
+    },
+    "eng": {
+        "title": "Invoices",
+        "headers": {
+            "provider": "Provider",
+            "origin_country": "Country of origin",
+            "provider_address": "Provider address",
+            "invoice_number": "Invoice number",
+            "invoice_date": "Invoice date",
+            "tax_id": "TAX-ID",
+            "incoterms": "Incoterms",
+            "operator": "Operator",
+            "rfc": "RFC",
+            "operator_fiscal_address": "Operator fiscal address",
+            "items": "Items",
+            "desc_es": "Description (ES)",
+            "desc_en": "Description (EN)",
+            "qty": "Quantity",
+            "unit": "Unit",
+            "unit_price": "Unit price",
+            "currency": "Currency",
+            "total_line": "Total",
+            "mark": "Mark",
+            "gross_weight": "Gross weight",
+            "net_weight": "Net weight",
+            "actions": "Actions"
+        },
+        "labels": {
+            "upload_invoices": "Upload invoices",
+            "step1": "Header",
+            "step2": "Items",
+            "next": "Next",
+            "edit_header": "Edit header",
+            "save": "Save",
+            "cancel": "Cancel",
+            "add": "Add",
+            "update": "Update",
+            "edit": "Edit",
+            "remove": "Remove",
+            "actions": "Actions",
+
+            "provider": "Provider",
+            "origin_country": "Country of origin",
+            "provider_address": "Provider address",
+            "invoice_number": "Invoice number",
+            "invoice_date": "Invoice date",
+            "tax_id": "TAX-ID",
+            "incoterms": "Incoterms",
+            "operator": "Operator",
+            "rfc": "RFC",
+            "operator_fiscal_address": "Operator fiscal address",
+
+            "invoice": "Invoice No.",
+            "date": "Date",
+
+            "items": "Items",
+            "total_items": "Total items",
+            "total": "Total",
+            "no_rows": "No items",
+
+            "desc_es": "Cove description (Spanish)",
+            "desc_en": "Cove description (English)",
+            "qty": "Quantity",
+            "unit": "Unit",
+            "unit_price": "Unit price",
+            "currency": "Currency",
+            "total_line": "Line total",
+            "mark": "Mark",
+            "gross_weight": "Gross weight",
+            "net_weight": "Net weight",
+
+            "fix_errors": "Fix the errors",
+            "fix_errors_detail": "Review the highlighted fields before continuing.",
+            "missing_data": "Missing data",
+            "line_required": "Enter at least Description (ES), Quantity and Unit Price.",
+            "missing_lines": "Missing items",
+            "missing_lines_detail": "Add at least one item before saving.",
+            "saved": "Invoice saved",
+            "saved_detail": "The invoice was saved successfully.",
+            "save_error": "Unable to save",
+            "save_error_detail": "An unexpected error occurred while saving the invoice."
+        },
+        "messages": {
+            "created": "Invoice created successfully",
+            "updated": "Invoice updated successfully",
+            "deleted": "Invoice deleted successfully",
+            "status_changed": "Invoice status updated successfully"
+        },
+        "validation": {
+            "provider_id": {
+                "required": "Provider is required"
+            },
+            "invoice_number": {
+                "required": "Invoice number is required"
+            },
+            "invoice_date": {
+                "required": "Invoice date is required"
+            },
+            "incoterms_id": {
+                "required": "Incoterm is required"
+            },
+            "operator_rfc": {
+                "required": "RFC is required",
+                "format": "RFC format is invalid"
+            },
+            "operator_fiscal_address": {
+                "required": "Fiscal address is required"
+            },
+            "desc_es": {
+                "required": "Description (ES) is required"
+            },
+            "desc_en": {
+                "required": "Description (EN) is required"
+            },
+            "qty": {
+                "required": "Quantity is required"
+            },
+            "unit_id": {
+                "required": "Unit is required"
+            },
+            "unit_price": {
+                "required": "Unit price is required"
+            },
+            "currency_id": {
+                "required": "Currency is required"
+            },
+            "gross_weight": {
+                "required": "Gross weight is required"
+            },
+            "net_weight": {
+                "required": "Net weight is required"
+            }
+        }
+    }
+}

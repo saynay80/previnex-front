@@ -1,0 +1,20 @@
+{
+  "spa": {
+    "title": "Página no encontrada",
+    "message": "¡Uy! Parece que te has perdido.",
+    "subtitle": "¡Regresa a la página de inicio si te atreves!",
+    "button": "¡Inicio!"
+  },
+  "eng": {
+    "title": "Page not found", 
+    "message": "Uh oh! Looks like you got lost.",
+    "subtitle": "Go back to the homepage if you dare!",
+    "button": "Home!"
+  },
+  "zho": {
+    "title": "页面未找到",
+    "message": "哎呀！看起来你迷路了。",
+    "subtitle": "如果你敢的话，回到主页吧！",
+    "button": "首页！"
+  }
+}

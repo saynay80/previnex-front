@@ -1,0 +1,89 @@
+{
+  "spa": {
+    "title": "Pre-registro",
+    "subtitle": "Pre-registrate en el sistema.",
+    "hasAccount": "¿Ya tienes cuenta?",
+    "loginText": "Inicia sesión",
+    "form": {
+      "labels": {
+        "name": "Nombre",
+        "last_name": "Primer apellido",
+        "second_last_name": "Segundo apellido",
+        "email": "Correo electrónico",
+        "password": "Contraseña",
+        "password_confirmation": "Repite la contraseña",
+        "language": "Idioma"
+      },
+      "placeholders": {
+        "name": "Ingresa tu nombre",
+        "last_name": "Ingresa tu primer paterno",
+        "second_last_name": "Ingresa tu segundo apellido",
+        "email": "Ingresa tu correo electrónico",
+        "password": "Ingresa tu contraseña",
+        "password_confirmation": "Repite tu contraseña",
+        "language": "Selecciona tu idioma"
+      },
+      "buttons": {
+        "submit": "Enviar"
+      }
+    }
+  },
+  "eng": {
+    "title": "Pre-registration",
+    "subtitle": "Pre-register in the system.",
+    "hasAccount": "Already have an account?",
+    "loginText": "Sign in",
+    "form": {
+      "labels": {
+        "name": "Name",
+        "last_name": "Last name",
+        "second_last_name": "Second last name",
+        "email": "Email",
+        "password": "Password",
+        "password_confirmation": "Repeat your password",
+        "language": "Language"
+      },
+      "placeholders": {
+        "name": "Enter your name",
+        "last_name": "Enter your last name",
+        "second_last_name": "Enter your second last name",
+        "email": "Enter your email",
+        "password": "Enter your password",
+        "password_confirmation": "Repeat your password",
+        "language": "Select your language"
+      },
+      "buttons": {
+        "submit": "Send"
+      }
+    }
+  },
+  "zho": {
+    "title": "预注册",
+    "subtitle": "在系统中预先注册。",
+    "hasAccount": "已有账户?",
+    "loginText": "登入",
+    "form": {
+      "labels": {
+        "name": "姓名",
+        "last_name": "姓氏",
+        "second_last_name": "第二姓氏",
+        "email": "电子邮件",
+        "password": "密码",
+        "password_confirmation": "重复密码",
+        "language": "语言"
+      },
+      "placeholders": {
+        "name": "请输入您的姓名",
+        "last_name": "请输入您的姓氏",
+        "second_last_name": "请输入您的第二姓氏",
+        "email": "请输入您的电子邮件",
+        "password": "请输入您的密码",
+        "password_confirmation": "请再次输入您的密码",
+        "language": "请选择您的语言"
+      },
+      "buttons": {
+        "submit": "发送"
+      }
+    }
+  }
+}

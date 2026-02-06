@@ -1,0 +1,14 @@
+[
+  {
+    "code": "EXW",
+    "name": "Ex Works",
+    "description": "En fábrica",
+    "status_id": 1
+  },
+  {
+    "code": "FOB",
+    "name": "Free On Board",
+    "description": "Franco a bordo",
+    "status_id": 1
+  }
+]

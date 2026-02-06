@@ -1,0 +1,403 @@
+
+    {
+  "spa": {
+    "navbar": {
+      "inicio": "Inicio",
+      "servicios": "Servicios",
+      "nosotros": "Nosotros",
+      "testimonios": "Testimonios",
+      "contacto": "Contacto",
+      "login": "Login"
+    },
+    "hero": {
+      "title": {
+        "main": "Una Plataforma,",
+        "sub": "Todos los Canales"
+      },
+      "description": "Administra tu inventario y expande tus ventas online sin complicaciones. Publica en múltiples marketplaces desde un solo lugar y maximiza tus oportunidades de negocio.",
+      "buttons": {
+        "discover": "Descubrir",
+        "login": "Login"
+      }
+    },
+    "servicios": {
+      "subtitle": "Nuestros servicios",
+      "title": "Soluciones para Impulsar tu Comercio Digital",
+      "description": "Ofrecemos herramientas tecnológicas diseñadas para facilitar la gestión de inventario y expandir tus ventas en múltiples canales de forma eficiente.",
+      "items": [
+        {
+          "title": "Gestión Centralizada de Inventario",
+          "description": "Administra todo tu inventario desde un solo lugar. Controla existencias, actualiza productos y mantén tu información siempre sincronizada."
+        },
+        {
+          "title": "Publicación Multicanal en Marketplaces",
+          "description": "Publica tus productos en los marketplaces más importantes de forma automática. Ahorra tiempo y maximiza tu alcance sin esfuerzos adicionales."
+        },
+        {
+          "title": "Sincronización de Stock en Tiempo Real",
+          "description": "Evita sobreventas y errores de inventario. Nuestro sistema actualiza las existencias en todos tus canales de venta en tiempo real."
+        },
+        {
+          "title": "Reportes y Análisis de Ventas",
+          "description": "Obtén reportes claros y detallados sobre tus productos, ventas y rendimiento en cada marketplace. Toma decisiones basadas en datos precisos."
+        }
+      ]
+    },
+
+    "marketplaces": {
+          "title": "Nuestros canales de venta",
+      "description": "Distribuimos nuestros productos en múltiples plataformas para mayor alcance y comodidad.",
+      "items": [
+        {
+          "name": "Coppel",
+          "description": "Encuentra nuestros productos en tiendas Coppel y su plataforma en línea.",
+          "image": "https://static.cdnlogo.com/logos/c/54/coppel.svg"
+        },
+        {
+          "name": "Mercado Libre",
+          "description": "Disponibles en el marketplace más grande de Latinoamérica.",
+          "image": "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/5.22.6/mercadolibre/logo__large_plus.png"
+        },
+        {
+          "name": "Walmart",
+          "description": "Compra en línea o en tiendas Walmart seleccionadas.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Walmart_logo.svg"
+        }
+        
+      ]
+    },
+
+
+    "nosotros": {
+      "subtitle": "Sobre nosotros",
+      "title": "Nuestra Historia",
+      "description": "Somos un equipo apasionado por la tecnología aplicada al comercio digital. Desde nuestros inicios, ayudamos a negocios a crecer automatizando procesos y expandiendo su presencia en línea.",
+      "mission": {
+        "title": "Nuestra misión",
+        "content": "Facilitar la transformación digital de los negocios, optimizando su operación y ayudándolos a llegar a más clientes de forma inteligente y eficiente."
+      },
+      "vision": {
+        "title": "Nuestra visión",
+        "content": "Convertirnos en la plataforma líder para la gestión de inventario y ventas multicanal, impulsando la rentabilidad y expansión de nuestros clientes."
+      }
+    },
+    "testimonios": {
+      "subtitle": "Testimonios",
+      "title": "Lo que dicen nuestros clientes",
+      "clients": [
+        {
+          "name": "Laura Martínez",
+          "position": "CEO, Empresa A",
+          "text": "El equipo entendió perfectamente nuestras necesidades y entregó una solución que superó todas nuestras expectativas. El diseño es elegante y la funcionalidad impecable."
+        },
+        {
+          "name": "Carlos Rodríguez",
+          "position": "Director, Empresa B",
+          "text": "Desde que implementamos la solución digital que nos proporcionaron, nuestras ventas han aumentado un 30%. La inversión ha valido cada centavo."
+        },
+        {
+          "name": "Ana López",
+          "position": "Gerente, Empresa C",
+          "text": "El servicio de atención al cliente es excepcional. Siempre están dispuestos a ayudar y a resolver cualquier duda. Una experiencia muy profesional."
+        }
+      ]
+    },
+    "contacto": {
+      "subtitle": "Contacto",
+      "title": "¿Hablamos?",
+      "description": "Estamos aquí para ayudarte. Contáctanos y te responderemos lo antes posible.",
+      "form": {
+        "name": "Nombre",
+        "name_placeholder": "Tu nombre",
+        "email": "Email",
+        "email_placeholder": "tu@ejemplo.com",
+        "message": "Mensaje",
+        "message_placeholder": "¿Cómo podemos ayudarte?",
+        "submit": "Enviar mensaje"
+      }
+    },
+    "footer": {
+      "company": "Empresa",
+      "services": "Servicios",
+      "legal": "Legal",
+      "contact": "Contacto",
+      "copyright": "© 2025 Tulum System, Inc. Todos los derechos reservados.",
+      "links": {
+        "about": "Sobre nosotros",
+        "careers": "Carreras",
+        "blog": "Blog",
+        "inventory": "Gestión de Inventario",
+        "multichannel": "Publicación Multicanal",
+        "analysis": "Análisis de Ventas",
+        "privacy": "Privacidad",
+        "terms": "Términos"
+      }
+    }
+  },
+  "eng": {
+    "navbar": {
+      "inicio": "Home",
+      "servicios": "Services",
+      "nosotros": "About Us",
+      "testimonios": "Testimonials",
+      "contacto": "Contact",
+      "login": "Login"
+    },
+    "hero": {
+      "title": {
+        "main": "One Platform,",
+        "sub": "All Channels"
+      },
+      "description": "Manage your inventory and expand your online sales effortlessly. Publish to multiple marketplaces from a single place and maximize your business opportunities.",
+      "buttons": {
+        "discover": "Discover",
+        "login": "Login"
+      }
+    },
+    "servicios": {
+      "subtitle": "Our services",
+      "title": "Solutions to Boost Your Digital Commerce",
+      "description": "We offer technological tools designed to facilitate inventory management and expand your sales across multiple channels efficiently.",
+      "items": [
+        {
+          "title": "Centralized Inventory Management",
+          "description": "Manage all your inventory from one place. Control stock, update products, and keep your information always synchronized."
+        },
+        {
+          "title": "Multichannel Marketplace Publishing",
+          "description": "Publish your products on the most important marketplaces automatically. Save time and maximize your reach without additional efforts."
+        },
+        {
+          "title": "Real-Time Stock Synchronization",
+          "description": "Avoid overselling and inventory errors. Our system updates stock across all your sales channels in real time."
+        },
+        {
+          "title": "Sales Reports and Analysis",
+          "description": "Get clear and detailed reports on your products, sales, and performance in each marketplace. Make decisions based on accurate data."
+        }
+      ]
+    },
+
+    "marketplaces": {
+  "title": "Our Sales Channels",
+  "description": "We distribute our products through multiple platforms for greater reach and convenience.",
+  "items": [
+    {
+      "name": "Coppel",
+      "description": "Find our products in Coppel stores and their online platform.",
+      "image": "https://static.cdnlogo.com/logos/c/54/coppel.svg"
+    },
+    {
+      "name": "Mercado Libre",
+      "description": "Available on the largest marketplace in Latin America.",
+      "image": "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/5.22.6/mercadolibre/logo__large_plus.png"
+    },
+    {
+      "name": "Walmart",
+      "description": "Shop online or in selected Walmart stores.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Walmart_logo.svg"
+    }
+  ]
+},
+
+    "nosotros": {
+      "subtitle": "About us",
+      "title": "Our Story",
+      "description": "We are a team passionate about technology applied to digital commerce. Since our beginnings, we have helped businesses grow by automating processes and expanding their online presence.",
+      "mission": {
+        "title": "Our mission",
+        "content": "Facilitate the digital transformation of businesses, optimizing their operation and helping them reach more customers in an intelligent and efficient way."
+      },
+      "vision": {
+        "title": "Our vision",
+        "content": "Become the leading platform for inventory management and multichannel sales, boosting the profitability and expansion of our clients."
+      }
+    },
+    "testimonios": {
+      "subtitle": "Testimonials",
+      "title": "What our clients say",
+      "clients": [
+        {
+          "name": "Laura Martinez",
+          "position": "CEO, Company A",
+          "text": "The team perfectly understood our needs and delivered a solution that exceeded all our expectations. The design is elegant and the functionality impeccable."
+        },
+        {
+          "name": "Carlos Rodriguez",
+          "position": "Director, Company B",
+          "text": "Since we implemented the digital solution they provided, our sales have increased by 30%. The investment was worth every penny."
+        },
+        {
+          "name": "Ana Lopez",
+          "position": "Manager, Company C",
+          "text": "The customer service is exceptional. They are always willing to help and solve any questions. A very professional experience."
+        }
+      ]
+    },
+    "contacto": {
+      "subtitle": "Contact",
+      "title": "Let's Talk?",
+      "description": "We're here to help you. Contact us and we'll get back to you as soon as possible.",
+      "form": {
+        "name": "Name",
+        "name_placeholder": "Your name",
+        "email": "Email",
+        "email_placeholder": "you@example.com",
+        "message": "Message",
+        "message_placeholder": "How can we help you?",
+        "submit": "Send message"
+      }
+    },
+    "footer": {
+      "company": "Company",
+      "services": "Services",
+      "legal": "Legal",
+      "contact": "Contact",
+      "copyright": "© 2025 Tulum System, Inc. All rights reserved.",
+      "links": {
+        "about": "About us",
+        "careers": "Careers",
+        "blog": "Blog",
+        "inventory": "Inventory Management",
+        "multichannel": "Multichannel Publishing",
+        "analysis": "Sales Analysis",
+        "privacy": "Privacy",
+        "terms": "Terms"
+      }
+    }
+  },
+  "zho": {
+    "navbar": {
+      "inicio": "首页",
+      "servicios": "服务",
+      "nosotros": "关于我们",
+      "testimonios": "客户评价",
+      "contacto": "联系我们",
+      "login": "登录"
+    },
+    "hero": {
+      "title": {
+        "main": "一个平台，",
+        "sub": "所有渠道"
+      },
+      "description": "轻松管理您的库存并扩展您的在线销售。从单一平台发布到多个市场，最大化您的业务机会。",
+      "buttons": {
+        "discover": "了解更多",
+        "login": "登录"
+      }
+    },
+    "servicios": {
+      "subtitle": "我们的服务",
+      "title": "提升您数字商务的解决方案",
+      "description": "我们提供专为高效促进库存管理和扩展多渠道销售而设计的技术工具。",
+      "items": [
+        {
+          "title": "集中库存管理",
+          "description": "从一个地方管理所有库存。控制库存，更新产品，并保持信息始终同步。"
+        },
+        {
+          "title": "多渠道市场发布",
+          "description": "自动发布您的产品到最重要的市场平台。节省时间并无需额外努力即可最大化您的覆盖范围。"
+        },
+        {
+          "title": "实时库存同步",
+          "description": "避免超卖和库存错误。我们的系统实时更新所有销售渠道的库存。"
+        },
+        {
+          "title": "销售报告和分析",
+          "description": "获取关于您的产品、销售和每个市场表现的清晰详细报告。基于准确数据做出决策。"
+        }
+      ]
+    },
+
+    "marketplaces": {
+  "title": "我们的销售渠道",
+  "description": "我们通过多个平台分销产品，以扩大覆盖范围并提供更大便利。",
+  "items": [
+    {
+      "name": "Coppel",
+      "description": "在 Coppel 实体店及其在线平台找到我们的产品。",
+      "image": "https://static.cdnlogo.com/logos/c/54/coppel.svg"
+    },
+    {
+      "name": "Mercado Libre",
+      "description": "可在拉丁美洲最大的市场平台上购买。",
+      "image": "https://http2.mlstatic.com/frontend-assets/ml-web-navigation/ui-navigation/5.22.6/mercadolibre/logo__large_plus.png"
+    },
+    {
+      "name": "Walmart",
+      "description": "可在线或在指定的 Walmart 商店购买。",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Walmart_logo.svg"
+    }
+  ]
+}
+,
+
+
+    "nosotros": {
+      "subtitle": "关于我们",
+      "title": "我们的故事",
+      "description": "我们是一个对数字商务应用技术充满热情的团队。自成立以来，我们通过自动化流程和扩展在线存在帮助企业成长。",
+      "mission": {
+        "title": "我们的使命",
+        "content": "促进企业的数字化转型，优化他们的运营并帮助他们以智能高效的方式接触更多客户。"
+      },
+      "vision": {
+        "title": "我们的愿景",
+        "content": "成为库存管理和多渠道销售的领先平台，提升我们客户的盈利能力和扩张。"
+      }
+    },
+    "testimonios": {
+      "subtitle": "客户评价",
+      "title": "客户怎么说",
+      "clients": [
+        {
+          "name": "劳拉·马丁内斯",
+          "position": "CEO, A公司",
+          "text": "团队完全理解我们的需求，并提供了超出我们所有期望的解决方案。设计优雅，功能完美。"
+        },
+        {
+          "name": "卡洛斯·罗德里格斯",
+          "position": "总监, B公司",
+          "text": "自从我们实施了他们提供的数字解决方案，我们的销售增长了30%。这项投资物有所值。"
+        },
+        {
+          "name": "安娜·洛佩兹",
+          "position": "经理, C公司",
+          "text": "客户服务非常出色。他们总是愿意帮助并解决任何问题。非常专业的体验。"
+        }
+      ]
+    },
+    "contacto": {
+      "subtitle": "联系我们",
+      "title": "我们聊聊？",
+      "description": "我们在这里帮助您。联系我们，我们将尽快回复您。",
+      "form": {
+        "name": "姓名",
+        "name_placeholder": "您的姓名",
+        "email": "电子邮件",
+        "email_placeholder": "您@示例.com",
+        "message": "留言",
+        "message_placeholder": "我们如何帮助您？",
+        "submit": "发送留言"
+      }
+    },
+    "footer": {
+      "company": "公司",
+      "services": "服务",
+      "legal": "法律",
+      "contact": "联系",
+      "copyright": "© 2025 Tulum System, Inc. 版权所有。",
+      "links": {
+        "about": "关于我们",
+        "careers": "职业机会",
+        "blog": "博客",
+        "inventory": "库存管理",
+        "multichannel": "多渠道发布",
+        "analysis": "销售分析",
+        "privacy": "隐私政策",
+        "terms": "条款"
+      }
+    }
+  }
+}

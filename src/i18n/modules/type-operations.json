@@ -1,0 +1,116 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estatus",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estatus"
+    },
+    "title": "Tipos de Operación",
+    "messages": {
+      "created": "Tipo de operación creado exitosamente",
+      "updated": "Tipo de operación actualizado exitosamente",
+      "status_changed": "Estado del tipo de operación cambiado exitosamente"
+    },
+    "validation": {
+      "name": {
+        "required": "El nombre es obligatorio",
+        "string": "El nombre debe ser una cadena de texto",
+        "max": "El nombre no puede tener más de 150 caracteres",
+        "unique": "El nombre ya existe en el sistema"
+      },
+      "description": {
+        "string": "La descripción debe ser una cadena de texto",
+        "max": "La descripción no puede tener más de 150 caracteres"
+      },
+      "status_id": {
+        "required": "El estado es obligatorio",
+        "integer": "El estado debe ser un número entero",
+        "exists": "El estado seleccionado no existe en el sistema"
+      }
+    }
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status"
+    },
+    "title": "Operation Types",
+    "messages": {
+      "created": "Operation type created successfully",
+      "updated": "Operation type updated successfully",
+      "status_changed": "Operation type status changed successfully"
+    },
+    "validation": {
+      "name": {
+        "required": "The name is required",
+        "string": "The name must be a string",
+        "max": "The name cannot exceed 150 characters",
+        "unique": "The name already exists in the system"
+      },
+      "description": {
+        "string": "The description must be a string",
+        "max": "The description cannot exceed 150 characters"
+      },
+      "status_id": {
+        "required": "The status is required",
+        "integer": "The status must be an integer",
+        "exists": "The selected status does not exist in the system"
+      }
+    }
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "description": "描述",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "名称",
+      "description": "描述",
+      "status": "状态"
+    },
+    "title": "操作类型",
+    "messages": {
+      "created": "操作类型创建成功",
+      "updated": "操作类型更新成功",
+      "status_changed": "操作类型状态更改成功"
+    },
+    "validation": {
+      "name": {
+        "required": "名称为必填项",
+        "string": "名称必须是字符串",
+        "max": "名称不能超过150个字符",
+        "unique": "系统中已存在该名称"
+      },
+      "description": {
+        "string": "描述必须是字符串",
+        "max": "描述不能超过150个字符"
+      },
+      "status_id": {
+        "required": "状态为必填项",
+        "integer": "状态必须是整数",
+        "exists": "所选状态在系统中不存在"
+      }
+    }
+  }
+}

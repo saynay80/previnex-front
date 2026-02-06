@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Operaciones Nacionales",
+    "description": "Gestiona operaciones y distribución dentro del país"
+  },
+  {
+    "name": "Importaciones y Aduanas",
+    "description": "Coordina procesos de importación y cumplimiento aduanal"
+  },
+  {
+    "name": "Atención al Cliente",
+    "description": "Gestiona incidencias, soporte y seguimiento postventa"
+  }
+]

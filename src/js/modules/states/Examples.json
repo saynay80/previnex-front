@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Nuevo León",
+    "code": "NL",
+    "country_id": 1
+  },
+  {
+    "name": "Ciudad de México",
+    "code": "CDMX",
+    "country_id": 1
+  }
+]

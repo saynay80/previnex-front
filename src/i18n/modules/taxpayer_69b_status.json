@@ -1,0 +1,44 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "status": "Estado"
+    },
+    "title": "Estatus Contribuyente 69-B"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "status": "Status"
+    },
+    "title": "Taxpayer 69-B Status"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "名称",
+      "status": "状态"
+    },
+    "title": "纳税人69-B状态"
+  }
+}

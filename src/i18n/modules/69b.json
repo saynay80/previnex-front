@@ -1,0 +1,65 @@
+{
+  "spa": {
+    "title": "Listado 69-B",
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "tax_id": "RFC/Tax ID",
+      "situation": "Situación del contribuyente",
+      "sat_global_official_number": "Núm. oficio global SAT",
+      "sat_global_official_date": "Fecha oficio global SAT",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "name": "Nombre",
+      "tax_id": "RFC/Tax ID",
+      "situation": "Situación del contribuyente",
+      "sat_global_official_number": "Número de oficio global definitivo SAT",
+      "sat_global_official_date": "Fecha de oficio global definitivo SAT",
+      "status": "Estado"
+    }
+  },
+  "eng": {
+    "title": "69-B Records",
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "tax_id": "Tax ID",
+      "situation": "Taxpayer Situation",
+      "sat_global_official_number": "SAT global official number",
+      "sat_global_official_date": "SAT global official date",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "name": "Name",
+      "tax_id": "Tax ID",
+      "situation": "Taxpayer Situation",
+      "sat_global_official_number": "SAT global official number",
+      "sat_global_official_date": "SAT global official date",
+      "status": "Status"
+    }
+  },
+  "zho": {
+    "title": "69-B 记录",
+    "headers": {
+      "id": "ID",
+      "name": "名称",
+      "tax_id": "税号",
+      "situation": "状况",
+      "sat_global_official_number": "SAT 全局正式函件编号",
+      "sat_global_official_date": "SAT 全局正式函件日期",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "name": "名称",
+      "tax_id": "税号",
+      "situation": "状况",
+      "sat_global_official_number": "SAT 全局正式函件编号",
+      "sat_global_official_date": "SAT 全局正式函件日期",
+      "status": "状态"
+    }
+  }
+}

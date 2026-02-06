@@ -1,0 +1,27 @@
+[
+  {
+    "key": "DECRE.GT",
+    "description": "Gastos de transporte, seguros y gastos conexos (manejo, carga y descarga) posteriores a la importación.",
+    "status_id": 1
+  },
+  {
+    "key": "DECRE.MC",
+    "description": "Costos de construcción, instalación, montaje, mantenimiento o asistencia técnica realizados después de la importación.",
+    "status_id": 1
+  },
+  {
+    "key": "DECRE.IM",
+    "description": "Impuestos interiores y contribuciones pagaderas en el país por la importación o venta de las mercancías.",
+    "status_id": 1
+  },
+  {
+    "key": "DECRE.RD",
+    "description": "Regalías o derechos de licencia que no constituyan condición de la venta de las mercancías.",
+    "status_id": 1
+  },
+  {
+    "key": "DECRE.OT",
+    "description": "Otros conceptos decrementables conforme a la normatividad aplicable.",
+    "status_id": 1
+  }
+]

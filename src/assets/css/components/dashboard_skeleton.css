@@ -1,0 +1,255 @@
+.dash-dashboard-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 20px;
+}
+
+.dash-skeleton-overview-row {
+  display: flex;
+  gap: 20px;
+}
+
+.dash-skeleton-circle-card {
+  flex: 1;
+  background-color: var(--w);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  animation: shimmer 1.dash-4s infinite linear;
+}
+
+.dash-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: conic-gradient(#d1d1d1 25%, #e0e0e0 25% 50%, #f0f0f0 50% 75%, #dcdcdc 75%);
+  mask-image: radial-gradient(circle, transparent 45%, black 46%);
+  animation: donutSpin 6s linear infinite;
+}
+
+.dash-circle-title,
+.dash-circle-subtitle {
+  height: 12px;
+  border-radius: 6px;
+  background: #ddd;
+  width: 60%;
+}
+
+.dash-skeleton-main-row {
+  display: flex;
+  gap: 24px;
+}
+
+.dash-skeleton-courses {
+  display: flex;
+  flex: 2;
+  gap: 20px;
+}
+
+.dash-course-card.dash-dense {
+  flex: 1;
+  background-color: var(--w);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  animation: shimmer 1.dash-4s infinite linear;
+}
+
+.dash-course-card.dash-dense .dash-image {
+  width: 100%;
+  height: 80px;
+  border-radius: 8px;
+  background: #e0e0e0;
+}
+
+.dash-course-title {
+  height: 12px;
+  width: 70%;
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.dash-course-subtitle {
+  height: 10px;
+  width: 80%;
+  background: #dadada;
+  border-radius: 4px;
+}
+
+.dash-course-subtitle.dash-short {
+  width: 50%;
+}
+
+.dash-metric-section {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dash-metric-label {
+  height: 8px;
+  width: 40%;
+  background: #bdbdbd;
+  border-radius: 4px;
+}
+
+.dash-metric-bar {
+  height: 8px;
+  width: 100%;
+  background: linear-gradient(90deg, #c6c6c6 30%, #e3e3e3 80%);
+  border-radius: 4px;
+}
+
+.dash-metric-bar.dash-alt {
+  background: linear-gradient(90deg, #d0d0d0 10%, #f0f0f0 90%);
+}
+
+.dash-course-footer {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dash-footer-line {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.dash-footer-line.dash-short {
+  width: 60%;
+}
+
+.dash-skeleton-side {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dash-batch-progress,
+.dash-leaderboard {
+  background-color: var(--w);
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: shimmer 1.dash-4s infinite linear;
+}
+
+.dash-section-title {
+  height: 14px;
+  width: 50%;
+  background: #cfcfcf;
+  border-radius: 4px;
+}
+
+.dash-progress-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dash-progress-label {
+  height: 10px;
+  width: 60%;
+  background: #dedede;
+  border-radius: 4px;
+}
+
+.dash-progress-bar {
+  height: 8px;
+  width: 100%;
+  background: linear-gradient(90deg, #bdbdbd 40%, #e5e5e5 60%);
+  border-radius: 4px;
+}
+
+.dash-leaderboard-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  
+}
+
+.dash-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #d8d8d8;
+}
+
+.dash-name-line {
+  width: 50%;
+  height: 10px;
+  background: #cfcfcf;
+  border-radius: 4px;
+}
+
+.dash-score {
+  margin-left: auto;
+  width: 30px;
+  height: 10px;
+  background: #bdbdbd;
+  border-radius: 4px;
+}
+
+.dash-skeleton-activity {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: shimmer 1.dash-4s infinite linear;
+}
+
+.dash-activity-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dash-activity-text-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dash-activity-line {
+  height: 10px;
+  background: #e1e1e1;
+  border-radius: 4px;
+  width: 100%;
+}
+
+.dash-activity-line.dash-short {
+  width: 60%;
+}
+
+@keyframes shimmer {
+  0% {
+    background: linear-gradient(90deg, #f0f0f0 0, #f6f6f6 40%, #f0f0f0 100%);
+    background-size: 600px 100%;
+    background-position: -600px 0;
+  }
+  100% {
+    background-position: 600px 0;
+  }
+}
+
+@keyframes donutSpin {
+  from { transform: rotate(0); }
+  to { transform: rotate(360deg); }
+}
+

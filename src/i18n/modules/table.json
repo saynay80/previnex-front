@@ -1,0 +1,81 @@
+{
+    "spa": {
+      "table": {
+        "search": "Buscar...",
+        "page": "Página",
+        "of": "de",
+        "perPage": "Registros por página",
+        "noData": "No se encontraron registros",
+        "modal": {
+          "create": "Crear",
+          "edit": "Editar"
+        },
+        "actions": {
+          "add": "Agregar",
+          "options": "Opciones"
+        },
+        "errors": {
+          "validation": "Error de validación",
+          "generic": "Ocurrió un error al guardar el registro.",
+          "unexpected": "¡Ups! Algo salió mal."
+        },
+        "success": {
+          "created": "Registro creado exitosamente.",
+          "updated": "Registro actualizado exitosamente."
+        }
+      }
+    },
+    "eng": {
+      "table": {
+        "search": "Search...",
+        "page": "Page",
+        "of": "of",
+        "perPage": "Records per page",
+        "noData": "No records found",
+        "modal": {
+          "create": "Create",
+          "edit": "Edit"
+        },
+        "actions": {
+          "add": "Add",
+          "options": "Options"
+        },
+        "errors": {
+          "validation": "Validation Error",
+          "generic": "An error occurred while saving the record.",
+          "unexpected": "Oops! Something went wrong."
+        },
+        "success": {
+          "created": "Record successfully created.",
+          "updated": "Record successfully updated."
+        }
+      }
+    },
+    "zho": {
+      "table": {
+        "search": "搜索...",
+        "page": "第",
+        "of": "共",
+        "perPage": "每页记录数",
+        "noData": "未找到记录",
+        "modal": {
+          "create": "创建",
+          "edit": "编辑"
+        },
+        "actions": {
+          "add": "添加",
+          "options": "操作"
+        },
+        "errors": {
+          "validation": "验证错误",
+          "generic": "保存记录时发生错误。",
+          "unexpected": "哎呀！出了点问题。"
+        },
+        "success": {
+          "created": "记录创建成功。",
+          "updated": "记录更新成功。"
+        }
+      }
+    }
+  }
+  

@@ -1,0 +1,50 @@
+{
+  "spa": {
+    "headers": {
+      "id": "Id",
+      "name": "Nombre",
+      "streat": "Calle",
+      "city": "Ciudad",
+      "state": "Estado",
+      "zip": "Código Postal",
+      "phone": "Teléfono",
+      "status": "Estatus",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "Id",
+      "name": "Nombre",
+      "streat": "Calle",
+      "city": "Ciudad",
+      "state": "Estado",
+      "zip": "Código Postal",
+      "phone": "Teléfono",
+      "status": "Estatus"
+    },
+    "title": "Sucursales"
+  },
+  "eng": {
+    "headers": {
+      "id": "Id",
+      "name": "Name",
+      "streat": "Street",
+      "city": "City",
+      "state": "State",
+      "zip": "Zip Code",
+      "phone": "Phone",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "Id",
+      "name": "Name",
+      "streat": "Street",
+      "city": "City",
+      "state": "State",
+      "zip": "Zip Code",
+      "phone": "Phone",
+      "status": "Status"
+    },
+    "title": "Branches"
+  }
+}

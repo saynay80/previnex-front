@@ -1,0 +1,21 @@
+{
+    "spa": {
+      "modal": {
+        "close": "Cerrar",
+        "save": "Guardar"
+      }
+    },
+    "eng": {
+      "modal": {
+        "close": "Close",
+        "save": "Save"
+      }
+    },
+    "zho": {
+      "modal": {
+        "close": "关闭",
+        "save": "保存"
+      }
+    }
+  }
+  

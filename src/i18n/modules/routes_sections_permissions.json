@@ -1,0 +1,29 @@
+{
+  "spa": {
+    "tabs": {
+      "roles": "1 - Roles",
+      "routes": "2 - Rutas",
+      "routes_permissions": "3 - Permisos de Rutas",
+      "sections": "4 - Secciones",
+      "sections_permissions": "5 - Permisos de Secciones"
+    }
+  },
+  "eng": {
+    "tabs": {
+      "roles": "1 - Roles",
+      "routes": "2 - Routes",
+      "routes_permissions": "3 - Route Permissions",
+      "sections": "4 - Sections",
+      "sections_permissions": "5 - Section Permissions"
+    }
+  },
+  "zho": {
+    "tabs": {
+      "roles": "1 - 角色",
+      "routes": "2 - 路由",
+      "routes_permissions": "3 - 路由权限",
+      "sections": "4 - 区块",
+      "sections_permissions": "5 - 区块权限"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+.bg-blue {
+    position: absolute;
+    right: 25%;
+    animation: rolling 2s ease-out forwards;
+    z-index: 1;
+}
+
+.animated-face-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.animated-face {
+    width: 100px;
+    height: 100px;
+    opacity: 1;
+    border-radius: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    filter: drop-shadow(2px 8px 10px rgba(0, 0, 0, 0.247));
+    transition: background 0.3s ease;
+}
+
+.animated-face.happy {
+    background: linear-gradient(135deg, rgb(58, 137, 255), rgb(9, 47, 170));
+}
+
+.animated-face.angry {
+    background: linear-gradient(135deg, rgb(255, 58, 58), rgb(170, 9, 9));
+}
+
+.animated-face.calming {
+    background: linear-gradient(135deg, rgb(58, 137, 255), rgb(9, 47, 170));
+
+}
+
+
+.animated-face.bounce {
+    background-color: var(--danger);
+    animation: bounce 0.8s ease;
+}
+
+.eye {
+    width: 25px;
+    height: 25px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.eye.left {
+    left: 25%;
+}
+
+.eye.right {
+    right: 25%;
+}
+
+.pupil {
+    width: 7px;
+    height: 7px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    transition: transform 0.05s linear;
+}
+
+.mouth {
+    width: 15px;
+    height: 5px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 25%;
+    transition: all 0.3s ease;
+}
+
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    30% { transform: translateY(-30px); }
+    50% { transform: translateY(0); }
+    70% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+@keyframes rolling {
+    0% {
+        transform: translateX(-300px) rotate(-360deg);
+        opacity: 0;
+        z-index: -4;
+    }
+    30% {
+        opacity: 0.3;
+       
+    }
+    50% {
+        opacity: 0.5;
+        z-index: 1;
+    }
+    70% {
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateX(0) rotate(0deg);
+        opacity: 1;
+    }
+}

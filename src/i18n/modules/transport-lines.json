@@ -1,0 +1,86 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "business_name": "Descripción",
+      "description": "Descripción",
+      "address": "Dirección",
+      "zip_code": "Código postal",
+      "phone": "Teléfono",
+      "tax_id": "RFC",
+      "email": "Correo electrónico",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "business_name": "Descripción",
+      "description": "Descripción",
+      "address": "Dirección",
+      "zip_code": "Código postal",
+      "phone": "Teléfono",
+      "tax_id": "RFC",
+      "email": "Correo electrónico",
+      "status": "Estado"
+    },
+    "title": "Líneas de transporte"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "business_name": "Description",
+      "description": "Description",
+      "address": "Address",
+      "zip_code": "ZIP code",
+      "phone": "Phone",
+      "tax_id": "Tax ID",
+      "email": "Email",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "business_name": "Description",
+      "description": "Description",
+      "address": "Address",
+      "zip_code": "ZIP code",
+      "phone": "Phone",
+      "tax_id": "Tax ID",
+      "email": "Email",
+      "status": "Status"
+    },
+    "title": "Transport lines"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "business_name": "描述",
+      "description": "描述",
+      "address": "地址",
+      "zip_code": "邮政编码",
+      "phone": "电话",
+      "tax_id": "税号",
+      "email": "电子邮件",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "名称",
+      "business_name": "描述",
+      "description": "描述",
+      "address": "地址",
+      "zip_code": "邮政编码",
+      "phone": "电话",
+      "tax_id": "税号",
+      "email": "电子邮件",
+      "status": "状态"
+    },
+    "title": "运输线路"
+  }
+}

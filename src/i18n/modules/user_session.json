@@ -1,0 +1,64 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "user": "Usuario",
+      "email": "Correo",
+      "device_name": "Dispositivo",
+      "ip": "IP",
+      "user_agent": "Agente",
+      "login_at": "Inicio de sesión",
+      "last_seen_at": "Última actividad",
+      "expires_at": "Expira",
+      "status": "Estado",
+      "actions": "Acciones",
+      "history": "Historial",
+      "revoke_session": "Cerrar sesion",
+      "revoked_at": "Fecha de cierre de sesion",
+      "revoke_reason": "Motivo de cierre"
+    },
+    "reasons": {
+      "logout": "Cierre de sesión",
+      "inactivity": "Inactividad",
+      "token_expired": "Token expirado",
+      "expired": "Token expirado",
+      "admin_revoke": "Revocada por administrador",
+      "admin_revoke_all": "Todas las sesiones revocadas por administrador",
+      "revoked_by_new_login": "Revocada por un nuevo inicio de sesión"
+    },
+    "title": "Administrador de sesiones",
+    "history_title": "Historial de sesiones"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "user": "User",
+      "email": "Email",
+      "device_name": "Device",
+      "ip": "IP",
+      "user_agent": "User Agent",
+      "login_at": "Login at",
+      "last_seen_at": "Last seen",
+      "expires_at": "Expires at",
+      "status": "Status",
+      "actions": "Actions",
+      "history": "History",
+      "revoke_session": "Log Out",
+      "revoked_at": "Session closing date",
+      "revoke_reason": "Reason for closure"
+
+    },
+    "reasons": {
+      "logout": "Logged out",
+      "inactivity": "Inactivity",
+      "token_expired": "Token expired",
+      "expired": "Token expired",
+      "admin_revoke": "Revoked by admin",
+      "admin_revoke_all": "All sessions revoked by admin",
+      "revoked_by_new_login": "Revoked by a new login"
+    },
+
+    "title": "Session manager",
+    "history_title": "Session history"
+  }
+}

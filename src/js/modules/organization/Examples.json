@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Logística del Centro",
+    "description": "Operador logístico nacional",
+    "business_name": "Logística del Centro SA de CV",
+    "tax_id": "LCE120101ABC",
+    "address": "Av. Insurgentes Sur 1234, CDMX",
+    "zip_code": "03100",
+    "phone": "5551234567",
+    "email": "contacto@logisticacentro.com"
+  },
+  {
+    "name": "Paquetería Express del Norte",
+    "description": "Mensajería y paquetería terrestre",
+    "business_name": "Paquetería Express del Norte SA de CV",
+    "tax_id": "PEN130202DEF",
+    "address": "Av. Universidad 800, Monterrey, NL",
+    "zip_code": "64000",
+    "phone": "8187654321",
+    "email": "servicio@pexnorte.mx"
+  },
+  {
+    "name": "Carga Aérea del Bajío",
+    "description": "Consolidación y carga aérea",
+    "business_name": "Carga Aérea del Bajío SA de CV",
+    "tax_id": "CAB140303GHI",
+    "address": "Blvd. Aeropuerto 4500, León, GTO",
+    "zip_code": "37545",
+    "phone": "4775558899",
+    "email": "contacto@cargabajio.com"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "name": "Facturas", "audit_type_id": null, "status_id": 1 },
+  { "name": "Packing List", "audit_type_id": null, "status_id": 1 },
+  { "name": "Contratos", "audit_type_id": null, "status_id": 1 },
+  { "name": "Cotizaciones", "audit_type_id": null, "status_id": 1 },
+  { "name": "Documentación SAT", "audit_type_id": null, "status_id": 1 }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Patte 001222222",
+    "number": "P0001",
+    "description_esp": "Artículo general usado en clasificación interna",
+    "description_eng": "General item used for internal classification",
+    "country_id": 152,
+    "unit_cost": "12.50",
+    "fraction": "8205.59.99",
+    "weight": "0.35"
+  },
+  {
+    "name": "Caja Estandar CH",
+    "number": "P0002",
+    "description_esp": "Caja de cartón chica para envíos nacionales",
+    "description_eng": "Small cardboard box for domestic shipments",
+    "country_id": 152,
+    "unit_cost": "8.20",
+    "fraction": "4819.10.01",
+    "weight": "0.25"
+  },
+  {
+    "name": "Caja Estandar MD",
+    "number": "P0003",
+    "description_esp": "Caja de cartón mediana para paquetería consolidada",
+    "description_eng": "Medium cardboard box for consolidated parcels",
+    "country_id": 152,
+    "unit_cost": "9.80",
+    "fraction": "4819.10.01",
+    "weight": "0.40"
+  },
+  {
+    "name": "Caja Estandar GD",
+    "number": "P0004",
+    "description_esp": "Caja grande para mercancía voluminosa no frágil",
+    "description_eng": "Large box for bulky, non-fragile goods",
+    "country_id": 152,
+    "unit_cost": "11.90",
+    "fraction": "4819.10.01",
+    "weight": "0.65"
+  },
+  {
+    "name": "Bolsa Acolchada XP",
+    "number": "P0005",
+    "description_esp": "Bolsa acolchada extraprotectora para electrónicos pequeños",
+    "description_eng": "Extra-protective padded bag for small electronics",
+    "country_id": 152,
+    "unit_cost": "6.70",
+    "fraction": "6305.32.01",
+    "weight": "0.10"
+  },
+  {
+    "name": "Etiqueta Térmica 4x6",
+    "number": "P0006",
+    "description_esp": "Etiqueta para guías de embarque, compatible con Zebra y TSC",
+    "description_eng": "Shipping label, compatible with Zebra and TSC",
+    "country_id": 152,
+    "unit_cost": "0.18",
+    "fraction": "4821.10.01",
+    "weight": "0.01"
+  },
+  {
+    "name": "Faja de Seguridad",
+    "number": "P0015",
+    "description_esp": "Cinta para empaque con leyenda de seguridad",
+    "description_eng": "Security-printed packing tape",
+    "country_id": 152,
+    "unit_cost": "3.60",
+    "fraction": "3919.10.01",
+    "weight": "0.20"
+  },
+  {
+    "name": "Tarima Standard",
+    "number": "P0008",
+    "description_esp": "Tarima de madera para envíos palletizados",
+    "description_eng": "Wood pallet for palletized shipments",
+    "country_id": 152,
+    "unit_cost": "18.00",
+    "fraction": "4415.20.01",
+    "weight": "12.00"
+  },
+  {
+    "name": "Guía Interna",
+    "number": "P0009",
+    "description_esp": "Código interno para rastreo dentro del almacén",
+    "description_eng": "Internal tracking code used in warehouse",
+    "country_id": 152,
+    "unit_cost": "0.10",
+    "fraction": "4901.99.99",
+    "weight": "0.01"
+  },
+  {
+    "name": "Protector Burbuja XL",
+    "number": "P0010",
+    "description_esp": "Material de protección para objetos frágiles",
+    "description_eng": "Protective material for fragile items",
+    "country_id": 152,
+    "unit_cost": "4.90",
+    "fraction": "3923.90.01",
+    "weight": "0.50"
+  }
+]

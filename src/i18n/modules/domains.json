@@ -1,0 +1,44 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Dominio",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Dominio",
+      "status": "Estado"
+    },
+    "title": "Dominios"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Domain",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Domain",
+      "status": "Status"
+    },
+    "title": "Domains"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "域名",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "域名",
+      "status": "状态"
+    },
+    "title": "域名"
+  }
+}

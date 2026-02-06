@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Comercializadora del Pacífico SA de CV",
+    "tax_id": "CPA120101AB1",
+    "situation": "Presunto",
+    "sat_global_official_number": "500-2024-12345",
+    "sat_global_official_date": "2024-03-10",
+    "status_id": 1
+  },
+  {
+    "name": "Servicios Empresariales Luna",
+    "tax_id": "SEL150203BC2",
+    "situation": "Definitivo",
+    "sat_global_official_number": "600-2023-98412",
+    "sat_global_official_date": "2023-11-25",
+    "status_id": 1
+  },
+  {
+    "name": "Grupo Orion Internacional",
+    "tax_id": null,
+    "situation": "Desvirtuado",
+    "sat_global_official_number": null,
+    "sat_global_official_date": null,
+    "status_id": 1
+  },
+  {
+    "name": "Importadora del Centro",
+    "tax_id": "IDC090512CD3",
+    "situation": "En proceso",
+    "sat_global_official_number": "700-2022-44321",
+    "sat_global_official_date": "2022-07-18",
+    "status_id": 1
+  },
+  {
+    "name": "Logística y Fletes Rivera",
+    "tax_id": "LFR050720GH5",
+    "situation": "Presunto",
+    "sat_global_official_number": "800-2024-77890",
+    "sat_global_official_date": "2024-01-15",
+    "status_id": 1
+  }
+]

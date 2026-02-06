@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Importación",
+    "description": "Movimiento de mercancías desde el extranjero hacia el territorio nacional."
+  },
+  {
+    "name": "Exportación",
+    "description": "Salida de mercancías del territorio nacional hacia otros países."
+  },
+  {
+    "name": "Tránsito Interno",
+    "description": "Circulación de mercancías dentro del país bajo control aduanero."
+  },
+  {
+    "name": "Tránsito Internacional",
+    "description": "Transporte de mercancías a través del territorio nacional hacia un tercer país."
+  },
+  {
+    "name": "Transbordo",
+    "description": "Transferencia de mercancías entre diferentes medios de transporte."
+  }
+]

@@ -1,0 +1,83 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "last_name": "Apellido paterno",
+      "second_last_name": "Apellido materno",
+      "tax_id": "Tax ID",
+      "patent": "Patente",
+      "fiscal_address": "Domicilio fiscal",
+      "agency_name": "Nombre de la agencia",
+      "agency_tax_id": "RFC/Tax ID de la agencia",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "name": "Nombre",
+      "last_name": "Apellido paterno",
+      "second_last_name": "Apellido materno",
+      "tax_id": "Tax ID",
+      "patent": "Patente",
+      "fiscal_address": "Domicilio fiscal",
+      "agency_name": "Nombre de la agencia",
+      "agency_tax_id": "RFC/Tax ID de la agencia",
+      "status": "Estado"
+    },
+    "title": "Agentes aduanales"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "last_name": "Last name",
+      "second_last_name": "Second last name",
+      "tax_id": "Tax ID",
+      "patent": "Patent",
+      "fiscal_address": "Fiscal address",
+      "agency_name": "Agency name",
+      "agency_tax_id": "Agency Tax ID",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "name": "Name",
+      "last_name": "Last name",
+      "second_last_name": "Second last name",
+      "tax_id": "Tax ID",
+      "patent": "Patent",
+      "fiscal_address": "Fiscal address",
+      "agency_name": "Agency name",
+      "agency_tax_id": "Agency Tax ID",
+      "status": "Status"
+    },
+    "title": "Customs Agents"
+  },
+  "zho": {
+    "headers": {
+      "id": "ID",
+      "name": "名称",
+      "last_name": "姓氏",
+      "second_last_name": "第二姓氏",
+      "tax_id": "税号",
+      "patent": "执照号",
+      "fiscal_address": "税务地址",
+      "agency_name": "代理公司名称",
+      "agency_tax_id": "代理公司税号",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "name": "名称",
+      "last_name": "姓氏",
+      "second_last_name": "第二姓氏",
+      "tax_id": "税号",
+      "patent": "执照号",
+      "fiscal_address": "税务地址",
+      "agency_name": "代理公司名称",
+      "agency_tax_id": "代理公司税号",
+      "status": "状态"
+    },
+    "title": "报关代理"
+  }
+}

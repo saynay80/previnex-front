@@ -1,0 +1,36 @@
+{
+    "spa": {
+      "dropzone": {
+        "messages": {
+          "drag": "Arrastra y suelta los archivos aquí o haz clic para seleccionarlos",
+          "drop": "Suelta los archivos aquí...",
+          "invalid-type": "Formato inválido",
+          "too-many-files": "Solo se pueden subir {max} archivo(s) como máximo",
+          "error-title": "Se encontraron los siguientes errores:"
+        }
+      }
+    },
+    "eng": {
+      "dropzone": {
+        "messages": {
+          "drag": "Drag and drop files here or click to select",
+          "drop": "Drop files here...",
+          "invalid-type": "Invalid file format",
+          "too-many-files": "You can upload a maximum of {max} file(s)",
+          "error-title": "The following errors were found:"
+        }
+      }
+    },
+    "zho": {
+      "dropzone": {
+        "messages": {
+          "drag": "拖放文件到此处或点击选择",
+          "drop": "将文件拖放到此处...",
+          "invalid-type": "文件格式无效",
+          "too-many-files": "最多只能上传 {max} 个文件",
+          "error-title": "发现以下错误："
+        }
+      }
+    }
+  }
+  

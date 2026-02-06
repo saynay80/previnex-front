@@ -1,0 +1,51 @@
+.chat-bubble {
+  position: relative;
+  padding: 10px 15px;
+  border-radius: 12px;
+  max-width: 90%;
+  margin-top: 10px;
+}
+
+.chat-bubble.me {
+  background-color: #c6beda;
+  color: #fff;
+  align-self: flex-end;
+}
+
+.chat-bubble.them {
+  background-color: #272727;
+  color: #ffffff;
+  align-self: flex-start;
+}
+
+.chat-bubble.me::after,
+.chat-bubble.them::after {
+  content: "";
+  position: absolute;
+  top: 10px;
+  border: 8px solid transparent;
+}
+
+.chat-bubble.me::after {
+  right: -15px;
+  border-left-color: #c6beda;
+}
+
+.chat-bubble.them::after {
+  left: -15px;
+  border-right-color: #272727;
+}
+
+.chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-header i {
+  color: #fff;
+}
+
+.icon {
+  color: var(--w) !important;
+}

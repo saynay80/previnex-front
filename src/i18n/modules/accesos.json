@@ -1,0 +1,230 @@
+{
+  "spa": {
+    "routes": {
+      "title": "Gestión de Rutas",
+      "columns": {
+        "id": "ID",
+        "name": "Nombre",
+        "status": "Estado"
+      },
+      "form": {
+        "id": "Id Grupo",
+        "name": "Nombre",
+        "status_id": "Estado"
+      }
+    },
+    "sections": {
+      "title": "Gestión de Secciones",
+      "columns": {
+        "id": "ID",
+        "route.name": "Ruta",
+        "name": "Sección",
+        "status": "Estado",
+        "actions": "Acciones"
+      },
+      "form": {
+        "id": "Id Sección",
+        "name": "Nombre",
+        "route_id": "Ruta",
+        "status_id": "Estado"
+      }
+    },
+    "routes_permissions": {
+      "title": "Permisos de Ruta",
+      "columns": {
+        "id": "ID",
+        "route.name": "Ruta",
+        "role.name": "Rol",
+        "actions": "Acciones"
+      },
+      "form": {
+        "id": "Id",
+        "route_id": "Ruta",
+        "role_id": "Rol",
+        "status_id": "Estado"
+      },
+      "tabs": {
+        "roles": "1 - Roles",
+        "routes": "2 - Rutas",
+        "routes_permissions": "3 - Permisos de Rutas",
+        "sections": "4 - Secciones",
+        "sections_permissions": "5 - Permisos de Secciones"
+      }
+    },
+    "sections_permissions": {
+      "title": "Permisos de Sección",
+      "columns": {
+        "id": "ID",
+        "route.name": "Ruta",
+        "section.name": "Sección",
+        "role.name": "Rol",
+        "r": "Leer",
+        "w": "Escribir",
+        "u": "Actualizar",
+        "d": "Eliminar",
+        "actions": "Acciones"
+      },
+      "form": {
+        "id": "ID",
+        "section_id": "Sección",
+        "role_id": "Rol",
+        "r": "Leer",
+        "w": "Escribir",
+        "u": "Actualizar",
+        "d": "Eliminar"
+      }
+    }
+  },
+  "eng": {
+    "routes": {
+      "title": "Route Management",
+      "columns": {
+        "id": "ID",
+        "name": "Name",
+        "status": "Status"
+      },
+      "form": {
+        "id": "Group ID",
+        "name": "Name",
+        "status_id": "Status"
+      }
+    },
+    "sections": {
+      "title": "Section Management",
+      "columns": {
+        "id": "ID",
+        "route.name": "Route",
+        "name": "Section",
+        "status": "Status",
+        "actions": "Actions"
+      },
+      "form": {
+        "id": "Section ID",
+        "name": "Name",
+        "route_id": "Route",
+        "status_id": "Status"
+      }
+    },
+    "routes_permissions": {
+      "title": "Route Permissions",
+      "columns": {
+        "id": "ID",
+        "route.name": "Route",
+        "role.name": "Role",
+        "actions": "Actions"
+      },
+      "form": {
+        "id": "ID",
+        "route_id": "Route",
+        "role_id": "Role",
+        "status_id": "Status"
+      },
+      "tabs": {
+        "roles": "1 - Roles",
+        "routes": "2 - Routes",
+        "routes_permissions": "3 - Route Permissions",
+        "sections": "4 - Sections",
+        "sections_permissions": "5 - Section Permissions"
+      }
+    },
+    "sections_permissions": {
+      "title": "Section Permissions",
+      "columns": {
+        "id": "ID",
+        "route.name": "Route",
+        "section.name": "Section",
+        "role.name": "Role",
+        "r": "Read",
+        "w": "Write",
+        "u": "Update",
+        "d": "Delete",
+        "actions": "Actions"
+      },
+      "form": {
+        "id": "ID",
+        "section_id": "Section",
+        "role_id": "Role",
+        "r": "Read",
+        "w": "Write",
+        "u": "Update",
+        "d": "Delete"
+      }
+    }
+  },
+  "zho": {
+    "routes": {
+      "title": "路由管理",
+      "columns": {
+        "id": "编号",
+        "name": "名称",
+        "status": "状态"
+      },
+      "form": {
+        "id": "组编号",
+        "name": "名称",
+        "status_id": "状态"
+      }
+    },
+    "sections": {
+      "title": "区块管理",
+      "columns": {
+        "id": "编号",
+        "route.name": "路由",
+        "name": "区块",
+        "status": "状态",
+        "actions": "操作"
+      },
+      "form": {
+        "id": "区块编号",
+        "name": "名称",
+        "route_id": "路由",
+        "status_id": "状态"
+      }
+    },
+    "routes_permissions": {
+      "title": "路由权限",
+      "columns": {
+        "id": "编号",
+        "route.name": "路由",
+        "role.name": "角色",
+        "actions": "操作"
+      },
+      "form": {
+        "id": "编号",
+        "route_id": "路由",
+        "role_id": "角色",
+        "status_id": "状态"
+      },
+      "tabs": {
+        "roles": "1 - 角色",
+        "routes": "2 - 路由",
+        "routes_permissions": "3 - 路由权限",
+        "sections": "4 - 区块",
+        "sections_permissions": "5 - 区块权限"
+      }
+    },
+    "sections_permissions": {
+      "title": "区块权限",
+      "columns": {
+        "id": "编号",
+        "route.name": "路由",
+        "section.name": "区块",
+        "role.name": "角色",
+        "r": "读取",
+        "w": "写入",
+        "u": "更新",
+        "d": "删除",
+        "actions": "操作"
+      },
+      "form": {
+        "id": "编号",
+        "section_id": "区块",
+        "role_id": "角色",
+        "r": "读取",
+        "w": "写入",
+        "u": "更新",
+        "d": "删除"
+      }
+    }
+  }
+}

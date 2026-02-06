@@ -1,0 +1,10 @@
+[
+  {
+    "operation_id": 1,
+    "status_id": 1,
+    "tracking_number": "TRK-TEST-1",
+    "goods_description": "PRUEBA TRACKING",
+    "quantity_u1": 1,
+    "uom_u1": "PZA"
+  }
+]

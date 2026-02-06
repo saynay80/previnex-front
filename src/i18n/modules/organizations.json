@@ -1,0 +1,52 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "business_name": "Razón social",
+      "tax_id": "RFC",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "status": "Estatus",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "business_name": "Razón social",
+      "tax_id": "RFC",
+      "address": "Dirección",
+      "zip_code": "Código postal",
+      "phone": "Teléfono",
+      "email": "Correo",
+      "status": "Estatus"
+    },
+    "title": "Compañías"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "business_name": "Business name",
+      "tax_id": "Tax ID",
+      "email": "Email",
+      "phone": "Phone",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "business_name": "Business name",
+      "tax_id": "Tax ID",
+      "address": "Address",
+      "zip_code": "ZIP code",
+      "phone": "Phone",
+      "email": "Email",
+      "status": "Status"
+    },
+    "title": "Companies"
+  }
+}

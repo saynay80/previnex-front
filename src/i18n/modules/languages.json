@@ -1,0 +1,50 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "code": "Código",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "code": "Código",
+      "status": "Estado"
+    },
+    "title": "Idiomas"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "code": "Code",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "code": "Code",
+      "status": "Status"
+    },
+    "title": "Languages"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "code": "代码",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "名称",
+      "code": "代码",
+      "status": "状态"
+    },
+    "title": "语言"
+  }
+}

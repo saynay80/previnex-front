@@ -1,0 +1,56 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "name_es": "Nombre (Español)",
+      "name_zh": "Nombre (Chino)",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "name": "Nombre",
+      "name_es": "Nombre en Español",
+      "name_zh": "Nombre en Chino",
+      "status": "Estado",
+      "id": "Id Rol"
+    },
+    "title": "Roles"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "name_es": "Name (Spanish)",
+      "name_zh": "Name (Chinese)",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "name": "Name",
+      "name_es": "Name in Spanish",
+      "name_zh": "Name in Chinese",
+      "status": "Status",
+      "id": "Role ID"
+    },
+    "title": "Roles"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "name_es": "名称 (西班牙语)",
+      "name_zh": "名称 (中文)",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "name": "名称",
+      "name_es": "西班牙语名称",
+      "name_zh": "中文名称",
+      "status": "状态",
+      "id": "角色编号"
+    },
+    "title": "角色"
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Auditoría Interna",
+    "description": "Revisión periódica de procesos internos de la organización",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría Externa",
+    "description": "Revisión realizada por auditores independientes externos",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría Financiera",
+    "description": "Verificación de estados financieros y registros contables",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría Operativa",
+    "description": "Evaluación de eficiencia y efectividad de operaciones",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría de Cumplimiento",
+    "description": "Verificación del cumplimiento de leyes, regulaciones y políticas",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría de Sistemas",
+    "description": "Revisión de controles y seguridad de sistemas de información",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría Fiscal",
+    "description": "Revisión del cumplimiento de obligaciones fiscales",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría Ambiental",
+    "description": "Evaluación del cumplimiento normativo ambiental",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría de Calidad",
+    "description": "Verificación de sistemas de gestión de calidad",
+    "status_id": 1
+  },
+  {
+    "name": "Auditoría de Seguridad",
+    "description": "Evaluación de controles de seguridad física y lógica",
+    "status_id": 1
+  }
+]

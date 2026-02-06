@@ -1,0 +1,257 @@
+import { useCallback, useEffect, useState } from "react";
+import apiService from "@/services/apiService";
+import Button from "@/components/shared/Button";
+import ConfirmAlert from "@/components/sweet/ConfirmAlert";
+import SweetAlert from "@/components/sweet/SweetAlert";
+import { loadModuleJson } from "@/../i18n/loader";
+import { useModuleTranslations } from "@/hooks/users/useModuleTranslations";
+
+import MaritimeOperationDocumentsList from "@/modules/maritime-operations/files/OperationDocumentsList";
+import OperationDocumentUploadModal from "@/modules/maritime-operations/files/OperationDocumentUploadModal";
+import MaritimeOperationDocumentPreviewModal from "@/modules/maritime-operations/files/OperationDocumentPreviewModal";
+
+const MaritimeOperationDocumentsPanel = ({
+  sectionName,
+  permissions,
+  operationId,
+  isRectified,
+  formMode,
+}) => {
+  const [texts, setTexts] = useState(null);
+  const [rows, setRows] = useState([]);
+  const [loading, setLoading] = useState(false);
+  const [uploading, setUploading] = useState(false);
+  const [selectedRequired, setSelectedRequired] = useState(null);
+  const [previewOpen, setPreviewOpen] = useState(false);
+  const [previewUrl, setPreviewUrl] = useState(null);
+  const [previewTitle, setPreviewTitle] = useState("");
+
+  const canEdit = formMode !== "view";
+
+  const loadTexts = useCallback(async () => {
+    const languageId = await useModuleTranslations();
+    const json = await loadModuleJson("maritime_operations", languageId);
+    const base = json || {};
+    setTexts({
+      title: base.title || "",
+      empty: base.empty || "",
+      empty_list: base.empty_list || "",
+      reload: base.reload || "",
+      upload: base.upload || "",
+      replace: base.replace || "",
+      view: base.view || "",
+      download: base.download || "",
+      required: base.required || "",
+      completed: base.completed || "",
+      pending: base.pending || "",
+      upload_title: base.upload_title || "",
+      saving: base.saving || "",
+      hint_pdf: base.hint_pdf || "",
+      delete: base.delete || "",
+      confirm_delete_title: base.confirm_delete_title || "",
+      confirm_delete_text: base.confirm_delete_text || "",
+      deleted_success: base.deleted_success || "",
+      help: base.help || "",
+    });
+  }, []);
+
+  const fetchDocuments = useCallback(async () => {
+    if (!operationId) {
+      setRows([]);
+      return;
+    }
+
+    setLoading(true);
+    try {
+      const params = new URLSearchParams({
+        operation_id: String(operationId),
+        is_rectified: isRectified ? "1" : "0",
+      });
+
+      const res = await apiService.get(
+        `/maritime-operation-documents/list-by-operation?${params}`
+      );
+
+      if (res?.status && Array.isArray(res.data)) {
+        setRows(res.data);
+      } else {
+        setRows([]);
+      }
+    } finally {
+      setLoading(false);
+    }
+  }, [operationId, isRectified]);
+
+  useEffect(() => {
+    loadTexts();
+  }, [loadTexts]);
+
+  useEffect(() => {
+    fetchDocuments();
+  }, [fetchDocuments]);
+
+  const preview = async (doc, title) => {
+    const r = await apiService.getBlob(
+      `/maritime-operation-documents/view/${doc.id}`,
+      { accept: "*/*" }
+    );
+
+    if (!r?.ok) return;
+
+    const url = URL.createObjectURL(r.data);
+    setPreviewUrl(url);
+    setPreviewTitle(title || texts?.view || "");
+    setPreviewOpen(true);
+  };
+
+  const download = async (row) => {
+    if (!row.operation_document_id) return;
+
+    const r = await apiService.getBlob(
+      `/maritime-operation-documents/download/${row.operation_document_id}`,
+      { accept: "*/*" }
+    );
+
+    if (!r?.ok) return;
+
+    const url = URL.createObjectURL(r.data);
+    const filename =
+      row.document?.name && row.document?.extension
+        ? `${row.document.name}.${row.document.extension}`
+        : "documento";
+
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+
+    URL.revokeObjectURL(url);
+  };
+
+  const deleteDocument = async (row) => {
+    if (!texts) return;
+
+    const result = await ConfirmAlert({
+      title: texts.confirm_delete_title || "",
+      text: texts.confirm_delete_text || "",
+    });
+
+    if (!result.isConfirmed) return;
+
+    const payload = {
+      required_document_id: row.required_document_id,
+    };
+
+    if (isRectified) {
+      payload.rectified_operation_id = operationId;
+    } else {
+      payload.operation_id = operationId;
+    }
+
+    const res = await apiService.put(
+      "/maritime-operation-documents/delete",
+      payload
+    );
+
+    if (res?.status) {
+      await SweetAlert("success", {
+        text: texts.deleted_success || "",
+      });
+      fetchDocuments();
+    }
+  };
+
+  const openUpload = (row) => {
+    if (!canEdit) return;
+    setSelectedRequired(row);
+    setUploading(true);
+  };
+
+  const closeUpload = () => {
+    setUploading(false);
+    setSelectedRequired(null);
+  };
+
+  const afterUploaded = async () => {
+    await fetchDocuments();
+    closeUpload();
+  };
+
+  const closePreview = () => {
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    setPreviewUrl(null);
+    setPreviewTitle("");
+    setPreviewOpen(false);
+  };
+
+  if (!texts) return null;
+
+  if (!operationId) {
+    return (
+      <div className="card br-10 shadow-sm mt-4 p-4 text-muted">
+        {texts.empty}
+      </div>
+    );
+  }
+
+  return (
+    <div className="card br-10 shadow-sm mt-4 border-0">
+      <div className="card-header p-4 bg-white border-0 d-flex justify-content-between align-items-center">
+        <div>
+          <div className="d-flex align-items-center gap-2">
+            <i className="bi bi-file-earmark-text" />
+            <span className="fw-semibold">{texts.title}</span>
+          </div>
+          {texts.help && (
+            <small className="text-muted d-block mt-1">{texts.help}</small>
+          )}
+        </div>
+
+        <Button
+          label={texts.reload}
+          className="btn-outline-secondary btn-sm"
+          icon={<i className="bi bi-arrow-clockwise" />}
+          onClick={fetchDocuments}
+        />
+      </div>
+
+      <div className="card-body p-4">
+        <MaritimeOperationDocumentsList
+          rows={rows}
+          loading={loading}
+          canEdit={canEdit}
+          texts={texts}
+          onUploadClick={openUpload}
+          onPreviewClick={(doc, title) => preview(doc, title)}
+          onDownloadClick={download}
+          onDeleteClick={deleteDocument}
+        />
+      </div>
+
+      {uploading && selectedRequired && (
+        <OperationDocumentUploadModal
+          open={uploading}
+          onClose={closeUpload}
+          onUploaded={afterUploaded}
+          requiredDocument={selectedRequired}
+          operationId={operationId}
+          isRectified={isRectified}
+          useMaritimeApi
+        />
+      )}
+
+      {previewOpen && previewUrl && (
+        <MaritimeOperationDocumentPreviewModal
+          open={previewOpen}
+          onClose={closePreview}
+          url={previewUrl}
+          title={previewTitle || texts.view}
+        />
+      )}
+    </div>
+  );
+};
+
+export default MaritimeOperationDocumentsPanel;

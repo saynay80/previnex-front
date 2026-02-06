@@ -1,0 +1,44 @@
+[
+  {
+    "legal_name": "COMERCIALIZADORA IMPORTEX SA DE CV",
+    "trade_name": "Importex",
+    "tax_id": "CIM850101ABC",
+    "curp": "GARC850101HDFRRL09",
+    "street": "Av. Insurgentes Sur",
+    "exterior_number": "1234",
+    "interior_number": "5B",
+    "neighborhood": "Del Valle",
+    "municipality_code": "015",
+    "state_code": "09",
+    "email": "contacto@importex.com",
+    "phone": "5555555555",
+    "country_id": 1,
+    "type_of_person_id": 1,
+    "status_id": 1
+  },
+  {
+    "legal_name": "EXPORTADORA DEL NORTE SA DE CV",
+    "trade_name": "ExpoNorte",
+    "tax_id": "EDN900215XYZ",
+    "street": "Blvd. Independencia",
+    "exterior_number": "890",
+    "neighborhood": "Centro",
+    "municipality_code": "019",
+    "state_code": "19",
+    "email": "ventas@exponorte.mx",
+    "phone": "8181234567",
+    "country_id": 1,
+    "type_of_person_id": 1,
+    "status_id": 1
+  },
+  {
+    "legal_name": "LOGISTICA INTERNACIONAL MX",
+    "trade_name": "LogiMX",
+    "tax_id": "LIM950330DEF",
+    "email": "info@logimx.com.mx",
+    "phone": "3331112233",
+    "country_id": 1,
+    "type_of_person_id": 1,
+    "status_id": 1
+  }
+]

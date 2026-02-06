@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 2521.04 510">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #170e42;
+      }
+
+      .cls-2 {
+        fill: url(#Degradado_sin_nombre_5);
+      }
+
+      .cls-3 {
+        fill: #fff;
+        font-family: DejaVuSansMono, 'DejaVu Sans Mono';
+        font-size: 231.22px;
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_5" data-name="Degradado sin nombre 5" x1="232.39" y1="162.78" x2="2622.09" y2="368.66" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6300bf"/>
+      <stop offset=".44" stop-color="#30027d"/>
+      <stop offset=".54" stop-color="#24036e"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <g>
+      <rect class="cls-1" x="0" y="47.17" width="162.53" height="32.59" rx="16.3" ry="16.3"/>
+      <rect class="cls-1" x="-22.94" y="22.94" width="75.9" height="30.02" rx="15.01" ry="15.01" transform="translate(52.96 22.94) rotate(90)"/>
+      <rect class="cls-1" x="130.28" y="310.08" width="119.07" height="33.48" rx="16.74" ry="16.74" transform="translate(-175.5 229.94) rotate(-45)"/>
+      <rect class="cls-1" x="138.94" y="346.49" width="316.48" height="36.02" rx="18.01" ry="18.01"/>
+      <rect class="cls-1" x="455.42" y="79.76" width="106.35" height="32.59" rx="16.3" ry="16.3"/>
+    </g>
+    <rect class="cls-1" x="162.53" y="410.82" width="65.18" height="65.18" rx="32.59" ry="32.59"/>
+    <rect class="cls-1" x="356.79" y="410.82" width="65.18" height="65.18" rx="32.59" ry="32.59"/>
+    <rect class="cls-1" x="147.09" y="270.16" width="368.36" height="36.02" rx="18.01" ry="18.01"/>
+    <rect class="cls-1" x="-11.15" y="159.68" width="261.17" height="36.02" rx="18.01" ry="18.01" transform="translate(240.04 .79) rotate(68.19)"/>
+    <rect class="cls-1" x="400.72" y="171.4" width="208.95" height="36.24" rx="18.12" ry="18.12" transform="translate(866.46 -211.25) rotate(111.47)"/>
+  </g>
+  <path class="cls-2" d="m665.04,50h1626c126.94,0,230,103.06,230,230h0c0,126.94-103.06,230-230,230H895.04c-126.94,0-230-103.06-230-230V50h0Z"/>
+  <text class="cls-3" transform="translate(891.49 343.25)"><tspan x="0" y="0">PriceStock</tspan></text>
+</svg>

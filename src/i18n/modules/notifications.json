@@ -1,0 +1,36 @@
+{
+    "spa": {
+      "notifications": {
+        "title": "Notificaciones",
+        "no-notifications": "No tienes notificaciones por ahora",
+        "delete-all": "Borrar todas las notificaciones",
+        "close": "Cerrar",
+        "new-notification": "Nueva Notificación",
+        "see-read": "Ver leídas",
+        "see-unread": "Ver no leídas"
+      }
+    },
+    "eng": {
+      "notifications": {
+        "title": "Notifications",
+        "no-notifications": "You have no notifications right now",
+        "delete-all": "Clear all notifications",
+        "close": "Close",
+        "new-notification": "New Notification",
+        "see-read": "See read",
+        "see-unread": "See unread"
+      }
+    },
+    "zho": {
+      "notifications": {
+        "title": "通知",
+        "no-notifications": "你现在没有任何通知",
+        "delete-all": "清除所有通知",
+        "close": "关闭",
+        "new-notification": "新通知",
+        "see-read": "参见阅读",
+        "see-unread": "查看未读"
+      }
+    }
+  }
+  

@@ -1,0 +1,34 @@
+{
+  "spa": {
+    "headers": {
+      "id": "Id",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "Id",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estado"
+    },
+    "title": "Tipos de Persona"
+  },
+  "eng": {
+    "headers": {
+      "id": "Id",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "Id",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status"
+    },
+    "title": "Type of Persons"
+  }
+}

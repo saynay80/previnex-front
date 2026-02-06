@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Juan",
+    "last_name": "Pérez",
+    "second_last_name": "Ramírez",
+    "tax_id": "JPR800101AB1",
+    "patent": "0012",
+    "fiscal_address": "Av. Aduana 120, Nuevo Laredo, TAMPS",
+    "agency_name": "Agencia Aduanal del Norte",
+    "agency_tax_id": "AAN990101AA1"
+  },
+  {
+    "name": "María",
+    "last_name": "López",
+    "second_last_name": "García",
+    "tax_id": "MLG820305BC2",
+    "patent": "0015",
+    "fiscal_address": "Blvd. Logística 450, Manzanillo, COL",
+    "agency_name": "Servicios Aduanales del Pacífico",
+    "agency_tax_id": "SAP990101BB2"
+  },
+  {
+    "name": "Carlos",
+    "last_name": "Hernández",
+    "second_last_name": "Soto",
+    "tax_id": "CHS750621CD3",
+    "patent": "0020",
+    "fiscal_address": "Calz. Frontera 900, Tijuana, BC",
+    "agency_name": "Agencia Fronteriza de Carga",
+    "agency_tax_id": "AFC000101CC3"
+  },
+  {
+    "name": "Lucía",
+    "last_name": "Martínez",
+    "second_last_name": "Ortega",
+    "tax_id": "LMO900214DD4",
+    "patent": "0035",
+    "fiscal_address": "Carr. Interpuerto 300, San Luis Potosí, SLP",
+    "agency_name": "Operaciones Aduanales del Centro",
+    "agency_tax_id": "OAC010101DD4"
+  },
+  {
+    "name": "Roberto",
+    "last_name": "Gómez",
+    "second_last_name": "Núñez",
+    "tax_id": "RGN850911EE5",
+    "patent": "0040",
+    "fiscal_address": "Parque Logístico 55, Veracruz, VER",
+    "agency_name": "Logística Aduanal del Golfo",
+    "agency_tax_id": "LAG020202EE5"
+  }
+]

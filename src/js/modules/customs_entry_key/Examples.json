@@ -1,0 +1,14 @@
+[
+  {
+    "key": "A1",
+    "description": "IMPORTACIÓN O EXPORTACIÓN DEFINITIVA.",
+    "observation": "Entrada de mercancías de procedencia extranjera para permanecer en territorio nacional por tiempo ilimitado.",
+    "status_id": 1
+  },
+  {
+    "key": "A3",
+    "description": "REGULARIZACIÓN DE MERCANCÍAS (IMPORTACIÓN DEFINITIVA).",
+    "observation": "Mercancías que se encuentran en territorio nacional sin haber cumplido con las formalidades del despacho aduanero.",
+    "status_id": 1
+  }
+]

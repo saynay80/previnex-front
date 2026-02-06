@@ -1,0 +1,50 @@
+{
+  "spa": {
+    "title": "Carpetas",
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "audit_type": "Tipo de Auditoría",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "name": "Nombre",
+      "audit_type": "Tipo de Auditoría",
+      "status": "Estado",
+      "select_audit_type": "Selecciona un tipo de auditoría"
+    }
+  },
+  "eng": {
+    "title": "Folders",
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "audit_type": "Audit Type",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "name": "Name",
+      "audit_type": "Audit Type",
+      "status": "Status",
+      "select_audit_type": "Select an audit type"
+    }
+  },
+  "zho": {
+    "title": "文件夹",
+    "headers": {
+      "id": "ID",
+      "name": "名称",
+      "audit_type": "审计类型",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "name": "名称",
+      "audit_type": "审计类型",
+      "status": "状态",
+      "select_audit_type": "选择审计类型"
+    }
+  }
+}

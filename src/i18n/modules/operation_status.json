@@ -1,0 +1,34 @@
+{
+    "spa": {
+        "headers": {
+            "id": "ID",
+            "name": "Nombre",
+            "description": "Descripción",
+            "status": "Estado",
+            "actions": "Acciones"
+        },
+        "labels": {
+            "id": "ID",
+            "name": "Nombre",
+            "description": "Descripción",
+            "status": "Estado"
+        },
+        "title": "Estados de Operación"
+    },
+    "eng": {
+        "headers": {
+            "id": "ID",
+            "name": "Name",
+            "description": "Description",
+            "status": "Status",
+            "actions": "Actions"
+        },
+        "labels": {
+            "id": "ID",
+            "name": "Name",
+            "description": "Description",
+            "status": "Status"
+        },
+        "title": "Operation Status"
+    }
+}

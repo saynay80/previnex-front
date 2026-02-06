@@ -1,0 +1,227 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "legal_name": "Razón Social",
+      "trade_name": "Nombre Comercial",
+      "tax_id": "RFC",
+      "curp": "CURP",
+      "street": "Calle",
+      "exterior_number": "Núm. Exterior",
+      "interior_number": "Núm. Interior",
+      "neighborhood": "Colonia",
+      "municipality_code": "Código Municipio",
+      "state_code": "Código Estado",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+
+      "country": "País",
+      "type_of_person": "Tipo de Persona",
+
+      "status": "Estatus",
+      "status_id": "Estatus",
+      "user": "Usuario",
+      "actions": "Acciones",
+
+      "created_at": "Creado",
+      "updated_at": "Actualizado",
+      "created_by": "Registrado por",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "Coincidencia 69B",
+      "taxpayer_69b_status": "Estatus 69B",
+      "taxpayer_69b_tax_id": "RFC 69B",
+      "taxpayer_69b_name": "Nombre 69B",
+      "sat_global_official_number": "No. oficio",
+      "sat_global_official_date": "Fecha oficio",
+      "presumption_number": "No. presunción",
+      "presumption_date": "Fecha presunción"
+    },
+    "labels": {
+      "id": "ID",
+      "legal_name": "Razón Social",
+      "trade_name": "Nombre Comercial",
+      "tax_id": "RFC",
+      "curp": "CURP",
+      "street": "Calle",
+      "exterior_number": "Núm. Exterior",
+      "interior_number": "Núm. Interior",
+      "neighborhood": "Colonia",
+      "municipality_code": "Código Municipio",
+      "state_code": "Código Estado",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+
+      "country_id": "País",
+      "type_of_person_id": "Tipo de Persona",
+
+      "status_id": "Estatus",
+      "user": "Usuario",
+
+      "created_at": "Creado",
+      "updated_at": "Actualizado",
+      "created_by": "Registrado por",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "Coincidencia 69B",
+      "taxpayer_69b_status": "Estatus 69B",
+      "taxpayer_69b_tax_id": "RFC 69B",
+      "taxpayer_69b_name": "Nombre 69B",
+      "sat_global_official_number": "No. oficio",
+      "sat_global_official_date": "Fecha oficio",
+      "presumption_number": "No. presunción",
+      "presumption_date": "Fecha presunción"
+    },
+    "title": "Catálogo Importación y Exportación"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "legal_name": "Legal Name",
+      "trade_name": "Trade Name",
+      "tax_id": "Tax ID",
+      "curp": "CURP",
+      "street": "Street",
+      "exterior_number": "Exterior Number",
+      "interior_number": "Interior Number",
+      "neighborhood": "Neighborhood",
+      "municipality_code": "Municipality Code",
+      "state_code": "State Code",
+      "email": "Email",
+      "phone": "Phone",
+
+      "country": "Country",
+      "type_of_person": "Type of Person",
+
+      "status": "Status",
+      "status_id": "Status",
+      "user": "User",
+      "actions": "Actions",
+
+      "created_at": "Created",
+      "updated_at": "Updated",
+      "created_by": "Created By",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "69B Match",
+      "taxpayer_69b_status": "69B Status",
+      "taxpayer_69b_tax_id": "69B Tax ID",
+      "taxpayer_69b_name": "69B Name",
+      "sat_global_official_number": "Official No.",
+      "sat_global_official_date": "Official Date",
+      "presumption_number": "Presumption No.",
+      "presumption_date": "Presumption Date"
+    },
+    "labels": {
+      "id": "ID",
+      "legal_name": "Legal Name",
+      "trade_name": "Trade Name",
+      "tax_id": "Tax ID",
+      "curp": "CURP",
+      "street": "Street",
+      "exterior_number": "Exterior Number",
+      "interior_number": "Interior Number",
+      "neighborhood": "Neighborhood",
+      "municipality_code": "Municipality Code",
+      "state_code": "State Code",
+      "email": "Email",
+      "phone": "Phone",
+
+      "country_id": "Country",
+      "type_of_person_id": "Type of Person",
+
+      "status_id": "Status",
+      "user": "User",
+
+      "created_at": "Created",
+      "updated_at": "Updated",
+      "created_by": "Created By",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "69B Match",
+      "taxpayer_69b_status": "69B Status",
+      "taxpayer_69b_tax_id": "69B Tax ID",
+      "taxpayer_69b_name": "69B Name",
+      "sat_global_official_number": "Official No.",
+      "sat_global_official_date": "Official Date",
+      "presumption_number": "Presumption No.",
+      "presumption_date": "Presumption Date"
+    },
+    "title": "Import & Export Catalog"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "legal_name": "法定名称",
+      "trade_name": "商业名称",
+      "tax_id": "税号",
+      "curp": "个人识别码",
+      "street": "街道",
+      "exterior_number": "外部编号",
+      "interior_number": "内部编号",
+      "neighborhood": "社区",
+      "municipality_code": "市政编码",
+      "state_code": "州编码",
+      "email": "电子邮件",
+      "phone": "电话",
+
+      "country": "国家",
+      "type_of_person": "人员类型",
+
+      "status": "状态",
+      "status_id": "状态",
+      "user": "用户",
+      "actions": "操作",
+
+      "created_at": "创建时间",
+      "updated_at": "更新时间",
+      "created_by": "创建者",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "69B 匹配",
+      "taxpayer_69b_status": "69B 状态",
+      "taxpayer_69b_tax_id": "69B 税号",
+      "taxpayer_69b_name": "69B 名称",
+      "sat_global_official_number": "官方编号",
+      "sat_global_official_date": "官方日期",
+      "presumption_number": "推定编号",
+      "presumption_date": "推定日期"
+    },
+    "labels": {
+      "id": "编号",
+      "legal_name": "法定名称",
+      "trade_name": "商业名称",
+      "tax_id": "税号",
+      "curp": "个人识别码",
+      "street": "街道",
+      "exterior_number": "外部编号",
+      "interior_number": "内部编号",
+      "neighborhood": "社区",
+      "municipality_code": "市政编码",
+      "state_code": "州编码",
+      "email": "电子邮件",
+      "phone": "电话",
+
+      "country_id": "国家",
+      "type_of_person_id": "人员类型",
+
+      "status_id": "状态",
+      "user": "用户",
+
+      "created_at": "创建时间",
+      "updated_at": "更新时间",
+      "created_by": "创建者",
+
+      "taxpayer_69b_badge": "69B",
+      "taxpayer_69b_match": "69B 匹配",
+      "taxpayer_69b_status": "69B 状态",
+      "taxpayer_69b_tax_id": "69B 税号",
+      "taxpayer_69b_name": "69B 名称",
+      "sat_global_official_number": "官方编号",
+      "sat_global_official_date": "官方日期",
+      "presumption_number": "推定编号",
+      "presumption_date": "推定日期"
+    },
+    "title": "进出口目录"
+  }
+}

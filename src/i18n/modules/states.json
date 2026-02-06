@@ -1,0 +1,106 @@
+{
+  "spa": {
+    "headers": {
+      "id": "Id",
+      "name": "Nombre",
+      "code": "Clave",
+      "country": "País",
+      "status": "Estatus",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "Id",
+      "name": "Nombre",
+      "code": "Clave",
+      "country": "País",
+      "status": "Estatus"
+    },
+    "title": "Estados",
+    "validation": {
+      "name": {
+        "required": "El nombre es obligatorio.",
+        "string": "El nombre debe ser texto.",
+        "max": "El nombre no debe exceder 255 caracteres.",
+        "unique": "Ya existe un estado con ese nombre."
+      },
+      "code": {
+        "required": "La clave es obligatoria.",
+        "string": "La clave debe ser texto.",
+        "max": "La clave no debe exceder 10 caracteres.",
+        "unique": "Ya existe un estado con esa clave."
+      },
+      "country_code": {
+        "required": "El país es obligatorio.",
+        "string": "El país debe ser texto.",
+        "max": "El país no debe exceder 10 caracteres.",
+        "exists": "El país seleccionado no existe."
+      },
+      "country_id": {
+        "required": "El país es obligatorio.",
+        "integer": "El país seleccionado no es válido.",
+        "exists": "El país seleccionado no existe."
+      },
+      "status_id": {
+        "exists": "El estatus seleccionado no existe."
+      }
+    },
+    "messages": {
+      "created": "Estado creado correctamente.",
+      "updated": "Estado actualizado correctamente.",
+      "destroyed": "Estado eliminado correctamente.",
+      "found": "Estado encontrado correctamente."
+    }
+  },
+  "eng": {
+    "headers": {
+      "id": "Id",
+      "name": "Name",
+      "code": "Code",
+      "country": "Country",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "Id",
+      "name": "Name",
+      "code": "Code",
+      "country": "Country",
+      "status": "Status"
+    },
+    "title": "States",
+    "validation": {
+      "name": {
+        "required": "Name is required.",
+        "string": "Name must be a string.",
+        "max": "Name must not exceed 255 characters.",
+        "unique": "A state with this name already exists."
+      },
+      "code": {
+        "required": "Code is required.",
+        "string": "Code must be a string.",
+        "max": "Code must not exceed 10 characters.",
+        "unique": "A state with this code already exists."
+      },
+      "country_code": {
+        "required": "Country is required.",
+        "string": "Country must be a string.",
+        "max": "Country must not exceed 10 characters.",
+        "exists": "The selected country does not exist."
+      },
+      "country_id": {
+        "required": "Country is required.",
+        "integer": "The selected country is not valid.",
+        "exists": "The selected country does not exist."
+      },
+      "status_id": {
+        "exists": "The selected status does not exist."
+      }
+    },
+    "messages": {
+      "created": "State created successfully.",
+      "updated": "State updated successfully.",
+      "destroyed": "State deleted successfully.",
+      "found": "State found successfully."
+    }
+  }
+}

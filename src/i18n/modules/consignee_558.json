@@ -1,0 +1,50 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "full_name": "Nombre Completo",
+      "tax_id": "RFC",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "full_name": "Nombre Completo",
+      "tax_id": "RFC",
+      "status": "Estado"
+    },
+    "title": "Consignatarios 558"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "full_name": "Full Name",
+      "tax_id": "Tax ID",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "full_name": "Full Name",
+      "tax_id": "Tax ID",
+      "status": "Status"
+    },
+    "title": "Consignees 558"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "full_name": "全名",
+      "tax_id": "税号",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "full_name": "全名",
+      "tax_id": "税号",
+      "status": "状态"
+    },
+    "title": "收货人558"
+  }
+}

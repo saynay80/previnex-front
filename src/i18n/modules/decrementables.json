@@ -1,0 +1,47 @@
+{
+  "spa": {
+    "title": "Decrementables",
+    "headers": {
+      "id": "ID",
+      "key": "Clave",
+      "description": "Descripción",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "key": "Clave",
+      "description": "Descripción",
+      "status": "Estado"
+    }
+  },
+  "eng": {
+    "title": "Decrementables",
+    "headers": {
+      "id": "ID",
+      "key": "Key",
+      "description": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "key": "Key",
+      "description": "Description",
+      "status": "Status"
+    }
+  },
+  "zho": {
+    "title": "应扣项目",
+    "headers": {
+      "id": "ID",
+      "key": "代码",
+      "description": "描述",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "key": "代码",
+      "description": "描述",
+      "status": "状态"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "spa": {
+    "panel": {
+      "labels": {
+        "organization": "Organización",
+        "business_unit": "Unidad de negocio",
+        "branch": "Sucursal",
+        "available_business_units": "Unidades disponibles",
+        "available_branches": "Sucursales disponibles"
+      },
+      "texts": {
+        "create_business_unit": "Crear unidad de negocio",
+        "create_branch": "Crear sucursal",
+        "import_business_unit": "Importar unidad de negocio",
+        "import_branch": "Importar sucursal",
+        "save": "Guardar",
+        "attach": "Vincular",
+        "processing": "Procesando...",
+        "linking": "Vinculando..."
+      },
+      "alerts": {
+        "no_business_units": "Esta organización no tiene unidades de negocio relacionadas.",
+        "no_branches": "Esta unidad de negocio no tiene sucursales relacionadas.",
+        "validation_title": "Error de validación",
+        "validation_text": "Por favor corrige los errores del formulario antes de guardar.",
+        "business_unit_created": "Unidad de negocio creada correctamente.",
+        "branch_created": "Sucursal creada correctamente.",
+        "business_unit_create_error": "Error al crear la unidad de negocio.",
+        "branch_create_error": "Error al crear la sucursal."
+      }
+    }
+  },
+  "eng": {
+    "panel": {
+      "labels": {
+        "organization": "Organization",
+        "business_unit": "Business unit",
+        "branch": "Branch",
+        "available_business_units": "Available business units",
+        "available_branches": "Available branches"
+      },
+      "texts": {
+        "create_business_unit": "Create business unit",
+        "create_branch": "Create branch",
+        "import_business_unit": "Import business unit",
+        "import_branch": "Import branch",
+        "save": "Save",
+        "attach": "Attach",
+        "processing": "Processing...",
+        "linking": "Attaching..."
+      },
+      "alerts": {
+        "no_business_units": "This organization has no related business units.",
+        "no_branches": "This business unit has no related branches.",
+        "validation_title": "Validation error",
+        "validation_text": "Please fix the form errors before saving.",
+        "business_unit_created": "Business unit created successfully.",
+        "branch_created": "Branch created successfully.",
+        "business_unit_create_error": "Error creating business unit.",
+        "branch_create_error": "Error creating branch."
+      }
+    }
+  }
+}

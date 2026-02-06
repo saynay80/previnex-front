@@ -1,0 +1,27 @@
+[
+  {
+    "full_name": "COMERCIALIZADORA MEXICO SA DE CV",
+    "tax_id": "CME850101ABC",
+    "status_id": 1
+  },
+  {
+    "full_name": "IMPORTADORA DEL NORTE SC",
+    "tax_id": "IDN900215XYZ",
+    "status_id": 1
+  },
+  {
+    "full_name": "LOGISTICA INTERNACIONAL MX",
+    "tax_id": "LIM950330DEF",
+    "status_id": 1
+  },
+  {
+    "full_name": "DISTRIBUIDORA NACIONAL SA",
+    "tax_id": "DNA880520GHI",
+    "status_id": 1
+  },
+  {
+    "full_name": "EXPORTACIONES GLOBALES",
+    "tax_id": "EGL920815JKL",
+    "status_id": 1
+  }
+]

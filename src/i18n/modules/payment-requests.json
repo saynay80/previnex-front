@@ -1,0 +1,90 @@
+{
+    "spa": {
+        "labels": {
+            "wizard_title": "Solicitud de pagos",
+
+            "general_data": "Datos Generales",
+            "destination_account_title": "Cuenta Destino",
+            "payment_info": "Información de Pago",
+            "review": "Revisión",
+
+            "reference_nexen": "Referencia Nexen",
+            "user-petition": "Usuario que emite",
+            "client": "Cliente",
+            "operator": "Operador",
+            "guide_or_container": "Guía / Contenedor",
+            "pedimento": "No. Pedimento",
+            "traffic_type": "Tipo Tráfico",
+
+            "destination_account": "Cuenta Destino",
+            "business_name": "Razón Social",
+            "rfc": "RFC",
+            "bank": "Banco",
+            "account": "Cuenta",
+            "clabe": "CLABE",
+            "swift_aba": "SWIFT / ABA",
+            "intermediary_bank": "Banco Intermediario",
+            "full_address": "Domicilio Completo",
+            "provider_reference": "Referencia Proveedor",
+
+            "concept": "Concepto",
+            "observations": "Observaciones",
+            "bank_reference": "Referencia Bancaria",
+            "amount": "Monto",
+            "currency": "Moneda",
+
+            "document_title": "Documento",
+            "document_help": "Selecciona el documento PDF que deseas cargar",
+
+            "advance": "Anticipo",
+            "financed": "Financiado",
+            "payment_type": "Tipo de Pago",
+
+            "review_title": "¿Estás seguro que la información es correcta?"
+        }
+    },
+    "eng": {
+        "labels": {
+            "wizard_title": "Payment request",
+
+            "general_data": "General data",
+            "destination_account_title": "Destination account",
+            "payment_info": "Payment information",
+            "review": "Review",
+
+            "reference_nexen": "Nexen reference",
+            "user-petition": "Issuing user",
+            "client": "Client",
+            "operator": "Operator",
+            "guide_or_container": "AWB / Container",
+            "pedimento": "Customs entry",
+            "traffic_type": "Traffic type",
+
+            "destination_account": "Destination account",
+            "business_name": "Business name",
+            "rfc": "Tax ID",
+            "bank": "Bank",
+            "account": "Account",
+            "clabe": "CLABE",
+            "swift_aba": "SWIFT / ABA",
+            "intermediary_bank": "Intermediary bank",
+            "full_address": "Full address",
+            "provider_reference": "Vendor reference",
+
+            "concept": "Concept",
+            "observations": "Remarks",
+            "bank_reference": "Bank reference",
+            "amount": "Amount",
+            "currency": "Currency",
+
+            "document_title": "Document",
+            "document_help": "Select the PDF document you want to upload",
+
+            "advance": "Advance",
+            "financed": "Financed",
+            "payment_type": "Payment type",
+
+            "review_title": "Are you sure the information is correct?"
+        }
+    }
+}

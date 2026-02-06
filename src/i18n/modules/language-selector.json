@@ -1,0 +1,27 @@
+{
+    "spa": {
+      "language-selector": {
+        "label": "Idioma",
+        "spanish": "Español",
+        "english": "Inglés",
+        "chinese": "Chino"
+      }
+    },
+    "eng": {
+      "language-selector": {
+        "label": "Language",
+        "spanish": "Spanish",
+        "english": "English",
+        "chinese": "Chinese"
+      }
+    },
+    "zho": {
+      "language-selector": {
+        "label": "语言",
+        "spanish": "西班牙语",
+        "english": "英语",
+        "chinese": "中文"
+      }
+    }
+  }
+  

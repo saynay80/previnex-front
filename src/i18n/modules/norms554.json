@@ -1,0 +1,41 @@
+{
+  "spa": {
+    "title": "Tipo de norma",
+    "headers": {
+      "id": "ID",
+      "norm_key": "Clave Norma",
+      "complement_1": "Complemento 1",
+      "complement_2": "Complemento 2",
+      "complement_3": "Complemento 3",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "norm_key": "Clave Norma",
+      "complement_1": "Complemento 1",
+      "complement_2": "Complemento 2",
+      "complement_3": "Complemento 3",
+      "status": "Estado"
+    }
+  },
+  "eng": {
+    "title": "Norm Type",
+    "headers": {
+      "id": "ID",
+      "norm_key": "Clave Norma",
+      "complement_1": "Complemento 1",
+      "complement_2": "Complemento 2",
+      "complement_3": "Complemento 3",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "norm_key": "Key Norm",
+      "complement_1": "Complement 1",
+      "complement_2": "Complement 2",
+      "complement_3": "Complement 3",
+      "status": "Status"
+    }
+  }
+}

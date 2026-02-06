@@ -1,0 +1,83 @@
+{
+  "spa": {
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "last-name": "Apellido",
+      "second-last-name": "Segundo Apellido",
+      "username": "Usuario",
+      "email": "Correo",
+      "role": "Rol",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "name": "Nombre",
+      "last-name": "Apellido",
+      "second-last-name": "Segundo Apellido",
+      "username": "Usuario",
+      "email": "Correo",
+      "email_local": "Correo (parte local)",
+      "domain": "Dominio",
+      "password": "Contraseña",
+      "role": "Rol",
+      "roles": "Roles",
+      "status": "Estado"
+    },
+    "title": "Usuarios"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "last-name": "Last Name",
+      "second-last-name": "Second Last Name",
+      "username": "Username",
+      "email": "Email",
+      "role": "Role",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "name": "Name",
+      "last-name": "Last Name",
+      "second-last-name": "Second Last Name",
+      "username": "Username",
+      "email": "Email",
+      "email_local": "Email (local part)",
+      "domain": "Domain",
+      "password": "Password",
+      "role": "Role",
+      "roles": "Roles",
+      "status": "Status"
+    },
+    "title": "Users"
+  },
+  "zho": {
+    "headers": {
+      "id": "编号",
+      "name": "名字",
+      "last-name": "姓氏",
+      "second-last-name": "次姓",
+      "username": "用户名",
+      "email": "电子邮件",
+      "role": "角色",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "name": "名字",
+      "last-name": "姓氏",
+      "second-last-name": "次姓",
+      "username": "用户名",
+      "email": "电子邮件",
+      "email_local": "电子邮件（本地部分）",
+      "domain": "域名",
+      "password": "密码",
+      "role": "角色",
+      "roles": "角色列表",
+      "status": "状态"
+    },
+    "title": "用户"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "spa": {
+    "modal": {
+      "title": "Cambiar contraseña",
+      "current_password": "Contraseña actual",
+      "new_password": "Nueva contraseña",
+      "password_confirmation": "Confirmar nueva contraseña",
+      "placeholders": {
+        "current": "Ingresa tu contraseña actual",
+        "new": "Ingresa tu nueva contraseña",
+        "confirm": "Confirma tu nueva contraseña"
+      },
+      "confirm": {
+        "title": "¿Actualizar contraseña?",
+        "text": "Se guardarán los cambios.",
+        "confirmText": "Guardar",
+        "cancelText": "Cancelar"
+      },
+      "success": {
+        "title": "Listo",
+        "text": "¡Contraseña actualizada correctamente!"
+      },
+      "errors": {
+        "fill_all": {
+          "title": "Completa los campos",
+          "text": "Todos los campos son obligatorios."
+        },
+        "same_password": {
+          "title": "Contraseña repetida",
+          "text": "La nueva contraseña no puede ser igual a la actual."
+        },
+        "not_match": {
+          "title": "No coinciden",
+          "text": "La confirmación no coincide con la nueva contraseña."
+        },
+        "not_updated": {
+          "title": "No se pudo actualizar",
+          "default_text": "Ocurrió un problema al actualizar la contraseña. Intenta de nuevo."
+        }
+      },
+      "saving": "Guardando..."
+    }
+  },
+  "eng": {
+    "modal": {
+      "title": "Change password",
+      "current_password": "Current password",
+      "new_password": "New password",
+      "password_confirmation": "Confirm new password",
+      "placeholders": {
+        "current": "Enter your current password",
+        "new": "Enter your new password",
+        "confirm": "Confirm your new password"
+      },
+      "confirm": {
+        "title": "Update password?",
+        "text": "Your changes will be saved.",
+        "confirmText": "Save",
+        "cancelText": "Cancel"
+      },
+      "success": {
+        "title": "Done",
+        "text": "Password updated successfully!"
+      },
+      "errors": {
+        "fill_all": {
+          "title": "Complete all fields",
+          "text": "All fields are required."
+        },
+        "same_password": {
+          "title": "Repeated password",
+          "text": "The new password cannot be the same as the current one."
+        },
+        "not_match": {
+          "title": "Passwords do not match",
+          "text": "The confirmation does not match the new password."
+        },
+        "not_updated": {
+          "title": "Could not update",
+          "default_text": "There was a problem updating your password. Please try again."
+        }
+      },
+      "saving": "Saving..."
+    }
+  },
+  "zho": {
+    "modal": {
+      "title": "修改密码",
+      "current_password": "当前密码",
+      "new_password": "新密码",
+      "password_confirmation": "确认新密码",
+      "placeholders": {
+        "current": "请输入当前密码",
+        "new": "请输入新密码",
+        "confirm": "再次输入新密码进行确认"
+      },
+      "confirm": {
+        "title": "确认更新密码？",
+        "text": "更改将会被保存。",
+        "confirmText": "保存",
+        "cancelText": "取消"
+      },
+      "success": {
+        "title": "完成",
+        "text": "密码已成功更新！"
+      },
+      "errors": {
+        "fill_all": {
+          "title": "请填写所有字段",
+          "text": "所有字段都是必填项。"
+        },
+        "same_password": {
+          "title": "密码重复",
+          "text": "新密码不能与当前密码相同。"
+        },
+        "not_match": {
+          "title": "密码不一致",
+          "text": "确认密码与新密码不一致。"
+        },
+        "not_updated": {
+          "title": "无法更新密码",
+          "default_text": "更新密码时发生错误，请稍后重试。"
+        }
+      },
+      "saving": "正在保存..."
+    }
+  }
+}

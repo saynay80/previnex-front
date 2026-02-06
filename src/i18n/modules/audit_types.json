@@ -1,0 +1,50 @@
+{
+  "spa": {
+    "title": "Tipos de Auditorías",
+    "headers": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Nombre",
+      "description": "Descripción",
+      "status": "Estado"
+    }
+  },
+  "eng": {
+    "title": "Audit Types",
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "id": "ID",
+      "name": "Name",
+      "description": "Description",
+      "status": "Status"
+    }
+  },
+  "zho": {
+    "title": "审计类型",
+    "headers": {
+      "id": "编号",
+      "name": "名称",
+      "description": "描述",
+      "status": "状态",
+      "actions": "操作"
+    },
+    "labels": {
+      "id": "编号",
+      "name": "名称",
+      "description": "描述",
+      "status": "状态"
+    }
+  }
+}

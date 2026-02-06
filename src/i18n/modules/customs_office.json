@@ -1,0 +1,44 @@
+{
+  "spa": {
+    "headers": {
+      "id": "Id",
+      "name": "Nombre",
+      "code": "Código",
+      "alias": "Alias",
+      "operation_date": "Fecha de Operación",
+      "operation_time": "Hora de Operación",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "labels": {
+      "name": "Nombre",
+      "code": "Código",
+      "alias": "Alias",
+      "operation_date": "Fecha de Operación",
+      "operation_time": "Hora de Operación",
+      "status": "Estado"
+    },
+    "title": "Aduanas"
+  },
+  "eng": {
+    "headers": {
+      "id": "ID",
+      "name": "Name",
+      "code": "Code",
+      "alias": "Alias",
+      "operation_date": "Operation Date",
+      "operation_time": "Operation Time",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "labels": {
+      "name": "Name",
+      "code": "Code",
+      "alias": "Alias",
+      "operation_date": "Operation Date",
+      "operation_time": "Operation Time",
+      "status": "Status"
+    },
+    "title": "Customs Offices"
+  }
+}
